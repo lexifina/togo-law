@@ -1,0 +1,3 @@
+# Texte
+Décision n° 1417/MEF/DF/DCO du 29/12/95 - Il est mis à la disposition de la Réunion de la Jeunesse, des Sports et des Loisirs un crédit de CINQ CENT MILLE (500.000) Francs CFA afin de permettre à la Fédération Togolaise d'Athlétisme de prendre part au championnat national de course sur route qu'organise son homologue du Benin le 18 Novembre 1995 dans le cadre des festivités de 16è sommet de la Francophonie.
+La dépense est imputable sur le budget général gestion 1995, section 09, chapitre 62, article 00-00, paragraphe 65 (Subventions : Équipe nationale et clubs engagés dans les compétitions internationales) et fera l'objet de procédure simplifiée au niveau de l'engagement.
