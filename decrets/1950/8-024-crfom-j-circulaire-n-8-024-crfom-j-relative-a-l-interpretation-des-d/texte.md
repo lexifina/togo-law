@@ -1,0 +1,43 @@
+# Texte
+CIRCULAIRE n° 8.024 CRFOM/1 relative à l'interprétation à donner aux dispositions de l'article 5, paragraphe III, 3°, du décret n° 50-461 du 21 avril 1950, portant règlement d'administration publique relatif au régime des pensions de la Caisse Intercoloniale de Retraites, à M.M.
+Le Commissaire de la République au Togo Lomé
+Depuis l'intervention du décret du 21 avril 1950, la Caisse de Retraites de la France d'Outre-mer a été saisie à plusieurs reprises de requêtes relatives à l'interprétation à donner aux dispositions de l'article 5, paragraphe III, 3°, du nouveau décret, ainsi conçu : « Le droit à la pension proportionnelle est acquis : « 3° — Sans condition de durée de services, aux fonctionnaires qui, se trouvant dans une position variable pour la retraite, atteignent la limite d'âge de leur emploi, ou l'âge de soixante ans, sans pouvoir prétendre à pension d'ancienneté ».
+Il apparaît utile en conséquence de bien préciser le sens et la portée de ces nouvelles dispositions.
+Il y a lieu de rappeler tout d'abord que sous l'empire de l'ancienne réglementation du décret du 1er novembre 1928, la limite d'âge normale est conférait, en elle-même, aucun droit spécial à pension aux fonctionnaires tributaires de la Caisse intercoloniale de Retraites.
+Ceux d'entre eux qui ne réunissaient pas à cette époque les conditions exigées pour prétendre à pension d'ancienneté, n'avaient droit à aucune pension.
+C'est pour remédier à cet état de choses, et permettre à tout fonctionnaire d'obtenir, en fin de carrière, une retraite, que le décret du 19 février 1937 sur les limites d'âge des tributaires de la Caisse intercoloniale de retraites régis par décret avait prévu, en son article 1er, deuxième alinéa, un recul de la limite d'âge, pour les fonctionnaires n'ayant pas droit à pension d'ancienneté, au jour de leur limite d'âge normale.
+Les intéressés étaient maintenus en activité jusqu'à ce qu'ils aient droit à pension, et au maximum jusqu'à soixante ans, époque à laquelle un droit à pension spéciale leur était ouvert par l'article 18 du décret du 1er novembre 1928, modifié par décret du 14 août 1943.
+Les mêmes dispositions avaient été rendues applicables aux fonctionnaires des cadres locaux, par des arrêtés des chefs de territoires.
+Or, le décret du 21 avril 1950, reproduisant sur ce point la nouvelle réglementation applicable aux fonctionnaires de l'Etat, a, d'une part, abrogé expressément l'article 18 du décret du 1er novembre 1928, et d'autre part ouvert un droit à pension proportionnelle à tous les agents qui atteignent la limite d'âge de leur emploi, sans pouvoir prétendre à pension d'ancienneté.
+La limite d'âge est ainsi devenue créatrice de droits à pension.
+JOURNAL OFFICIEL DU TERRITOIRE DU TOGO
+Les dispositions de l'article 5, paragraphe III, 3a, rendent, par la même, caduques celles de l'article 1er 2e alinéa, du décret du 19 février 1937, et les dispositions analogues des arrêtés locaux. Elles entraînent, par ailleurs, l'obligation pour l'administration, de mettre à la retraite tous les fonctionnaires dès qu'ils atteignent la limite d'âge normale fixée pour l'emploi qu'ils occupent, limite d'âge qui, du fait de l'intervention de la loi du 27 août 1947, est pour la grande majorité, de 55 ans, reculée de un, deux, ou trois ans, pour charge de famille.
+De toute façon, ainsi que le stipule l'article 2, § 11, du décret du 21 avril 1950, les services accomplis postérieurement à la limite d'âge ne peuvent être pris en compte dans une pension. Par conséquent, les fonctionnaires qui, pour une raison quelconque, ont été maintenus en activité au-delà de leur limite d'âge normale, doivent être informés que leurs services admissibles à pension seront arrêtés au jour de cette limite d'âge, ou, au maximum, au jour de la publication du décret du 21 avril 1950, et qu'il ne pourra pas être tenu compte des promotions, ou reclassements, dont il auraient bénéficié après cette date.
+D'autre part, certains fonctionnaires âgés de plus de 55 ans, faisant référence au corps de phrase « ou l'âge de soixante ans » figurant au § III, 3°, de l'article 5 du dit décret, ont contesté la légalité de la décision les admettant à la retraite pour limite d'âge, et sollicité leur maintien en activité jusqu'à 60 ans.
+Il y a lieu de considérer, à cet égard, que les termes « ou l'âge de 60 ans » figurant au décret du 21 avril 1950 ne font que reproduire ceux figurant à l'article 6 § III, 3°, de la loi du 20 septembre 1948 portant réforme du régime général des retraites.
+Or, il ressort, tant de la discussion de cette loi devant le Conseil de la République (J.O. débats parlementaires Conseil de la République du 28 août 1948 — page 2872), que des précisions données par le Ministère des Finances (Réponse à une question écrite, J.O. débats parlementaires Assemblée Nationale du 6 avril 1949 — page 2112), que le corps de phrase en question n'a été introduit dans la nouvelle réglementation que pour permettre aux personnels dont la limite d'âge normale est supérieure à soixante ans, de quitter l'administration, s'ils le désirent, dès soixante ans, avec un droit à pension, qui ne leur aurait été ouvert, sans cela, qu'au jour de leur limite d'âge.
+En ce qui concerne les fonctionnaires tributaires de la Caisse de Retraites de la France d'outre-mer, aucun d'entre eux, actuellement, n'a de limite d'âge supérieure à 60 ans. Par conséquent les termes « ou l'âge de soixante ans » figurant à l'article 5, § III, 3°, du décret du 21 avril 1950 sont sans effet à leur égard et ne peuvent, en aucun cas, être invoqués pour maintenir les intéressés en activité au-delà de la limite d'âge fixée pour leur emploi.
+Les précisions données par la présente circulaire ont pour but d'éviter à l'avenir toute contestation de la part des fonctionnaires placés sous vos ordres admissibles à la retraite pour limite d'âge. Vous voudrez bien, en conséquence, donner à cette circulaire la plus large diffusion, notamment par la voie des journaux officiels des Territoires.
+Par autorisation,
+Le directeur du personnel
+Directeur de la caisse de retraites de la
+France d'Outre-mer,
+R. LEBEGUE.
+Prime d'assurance de bagages
+Paris, le 14 octobre 1950.
+CIRCULAIRE n° 59.162 Pel/BE relative au remboursement des primes d'assurance de bagages.
+LE MINISTRE DE LA FRANCE D'OUTRE-MER à M.M. les Gouverneurs Généraux, Hauts
+Commissaires, Commissaires de la
+République, Gouverneurs et
+Chefs de Territoire.
+Mon attention a été appelée sur les risques de toute nature auxquels sont soumis les bagages des fonctionnaires et des militaires servant dans les Territoires relevant du département de la France d'Outre-mer au cours des transports maritimes ou aériens et des manutentions diverses dont ils font l'objet.
+Pour se prémunir contre ces risques, les intéressés contractent le plus souvent des assurances auprès de compagnies privées et doivent ainsi assumer le paiement de primes élevées.
+Les dépenses effectuées à ce titre constituant des frais accessoires de transport, il a paru équitable d'en imputer le montant au budget supportant la charge du dit transport.
+J'ai l'honneur de vous faire connaître que le ministre du Budget vient de donner son accord au remboursement aux fonctionnaires et militaires susvisés du montant des primes payées par eux pour l'assurance de leurs bagages et ceux de leur famille dans la limite des poids maxima autorisés au cours des transports effectués par la voie maritime ou aérienne entre la Métropole (ou le territoire d'origine) et le territoire d'affectation des intéressés et vice-versa.
+Le remboursement sera également accordé pour les primes d'assurance des bagages et, éventuellement, du mobilier transportés par la voie maritime ou aérienne dans l'intérieur des Territoires d'Outre-mer à l'occasion de mutation de service.
+Par analogie avec les dispositions appliquées au personnel relevant du ministère des Affaires étrangères, le montant maximum des primes remboursables est fixé à 80.000 francs métropolitains quels que soient le grade ou le classement et la situation de famille du personnel en cause.
+En revanche, aucune indemnité pour « perte d'effets » ne devra être accordée aux fonctionnaires et militaires bénéficiant du remboursement des primes d'assurances à l'occasion des pertes et dégradations subies au cours des transports et manutentions couverts par les polices d'assurance contractées par les intéressés.
+1006 JOURNAL OFFICIEL DU TERRITOIRE DU TOGO 16 novembre 1950
+Je vous prie de m'accuser réception de la présente circulaire que vous voudrez bien faire insérer au Journal officiel de votre Territoire.
+Pour le ministre et par délégation Le directeur du cabinet Pierre NICOLAY.
+Douanec
