@@ -1,0 +1,4 @@
+# Texte
+No 44-MJ du 11-11-65 — Sont désignés comme officiers de police judiciaire, en application de l'article 9, paragraphe 6 du Code d'Instruction Criminelle, modifié par la loi n° 65-5 du 14 juin 1965 :
+Les sous-officiers de Gendarmerie dont les noms suivent :
+- Namessi Emmanuel, adjudant-chef en service à Lomé. - West Franklin, adjudant-chef en service à Lomé. - Amekoulape Céphas, adjudant en service à Lomé. - Poyode Tagba Alexandre, adjudant en service à Sokodé. - Pindra Louckmanou, maréchal-des-logis chef en service à Lomé. - Djaglo Jean-Marie, maréchal-des-logis en service à Lama-Kara. - Abalo Komi, maréchal-des-logis en service à Sokodé. - Gomez Aleiat, maréchal-des-logis en service à Lomé. - Ali Issaka, maréchal-des-logis en service à Anécho. - Koumou Michel, maréchal-des-logis en service à Bassari. - Amouzou Koami, maréchal-des-logis en service à Tabligbo.
