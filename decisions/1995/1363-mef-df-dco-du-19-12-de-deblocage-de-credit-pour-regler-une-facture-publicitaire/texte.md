@@ -1,0 +1,3 @@
+# Texte
+Décision n° 1363/MEF/DF/DCO du 19/12/95 - Il est mis à la disposition de la Direction des Affaires Communes (Ministère de l'Economie et de Finances), un crédit de DEUX CENT DIX MILLESIXCENTS (210.600) Francs CFA pour servir à régler la facture N° 195/95/PU en date du 21 Septembre 1995, rédative aux insertions publicitaires "Avis de vacance de poste SHELTER AFRIQUE, NAIROBI, KENYA, Directeur Général dans TOGO-PRESSE.
+La dépense est imputable sur le budget général gestion 1995, section 09, chapitre 62, article 09 - 21, paragraphe 99 (Dépenses exceptionnelles) et fera l'objet de procédure simplifiée au niveau de l'engagement.
