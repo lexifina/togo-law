@@ -1,0 +1,5 @@
+# Préambule
+ARRETE N° 493/MEF/DA du 31 décembre 1981 portant suspension de l'arrêté n° 433/MEF/DA du 17 novembre 1981, approuvant le transfert de portefeuille de sinistres en suspens du groupement français d'assurances au groupement togolais d'assurances.
+LE MINISTRE DE L'ECONOMIE ET DES FINANCES,
+Vu l'article 21 de la constitution ; Vu l'ordonnance n° 36 du 12 août 1968 portant réglementation des organismes d'assurances de toute nature et des opérations d'assurance, notamment ses articles 8 et 9 ; Vu le décret n° 70-102 du 9 avril 1970 accordant l'agrément à la société le « groupement français d'assurances » pour pratiquer des opérations d'assurances sur la territoire de la République Togolaise ; Vu l'arrêté n° 623/MFE/DA du 11 février 1974 portant agrément de la société le « groupement togolais d'assurances » ; Vu l'arrêté n° 433/MFE/DA du 17 novembre 1981 approuvant le transfert de portefeuille de sinistres en suspens d'une société d'assurances ; Sur proposition du directeur des assurances ;
+ARRETE :
