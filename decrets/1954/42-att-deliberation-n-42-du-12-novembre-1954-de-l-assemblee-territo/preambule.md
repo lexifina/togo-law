@@ -1,0 +1,5 @@
+# Préambule
+DELIBERATION N° 42. du 12 novembre 1954 portant modification du tarif fiscal d'entrée.
+L'Assemblée Territoriale du Togo;
+Vu le décret du 3 janvier 1946 portant réorganisation administrative du territoire du Togo et création d'assemblées représentatives; Vu le décret du 25 octobre 1946 portant création d'une Assemblée Représentative au Togo; Vu la loi n° 52-130 du 6 février 1952 relative à la formation des assemblées de groupe et des assemblées locales d'Afrique Occidentale Française et du Togo, d'Afrique Equatoriale Française et du Cameroun et de Madagascar, promulguée au Togo par arrêté n° 182-52/Cab. du 10 février 1952; Délibérant conformément aux dispositions de l'article 34 du décret du 25 octobre 1946; Vu la délibération n° 24-49 du 25 avril 1949 de l'assemblée représentative du Togo portant refonte du tarif fiscal d'entrée et de sortie, ensemble les délibérations la modifiant ou la complétant; Vu le rapport de présentation n° 39/AD/S. du 2 juin 1954 du Commissaire de la République;
+A adopté dans sa séance du 12 novembre 1954, les dispositions dont la teneur suit :
