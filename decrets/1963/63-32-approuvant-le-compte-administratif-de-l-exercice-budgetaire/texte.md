@@ -1,0 +1,3 @@
+# Texte
+No 63-32 du 20-3-63. — Est approuvé le compte administratif du Centre National Hospitalier de Lomé — exercice 1961 s'élevant en recettes à la somme de cent soixante et un millions quatre cent soixante neuf mille deux cent cinquante sept francs (161.469.257 frs.) et en dépenses à la somme de cent cinquante deux millions neuf cent quatre vingt six mille sept cent douze francs (152.986.712 francs) d'où un excédent de recettes sur les dépenses de huit millions quatre cent quatre vingt deux mille cinq cent quarante cinq francs 8.482.545 francs).
+Le Ministre des Finances et le Ministre de la Santé Publique sont chargés, chacun en ce qui le concerne, de l'exécution du présent décret.
