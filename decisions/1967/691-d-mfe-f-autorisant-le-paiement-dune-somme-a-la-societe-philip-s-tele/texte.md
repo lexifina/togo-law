@@ -1,0 +1,4 @@
+# Texte
+No 691-D-MFE-F du 19-12-67 — Est autorisé le paiement par virement en faveur de la société Philip's Telecommunicatie Industrie, à son compte tenu chez la Rotterdamsche Bank N.V. à Amsterdam (Pays-Bas), de la somme de cent huit mille quatre cent seize (108.416) Florins Hollandais soit sept millions trois cent quatre vingt treize mille neuf cent soixante et onze (7.393.971) francs cta, au titre de la traite échue au 9 novembre 1967, selon contrat autocommutateur de modernisation du réseau togolais de télécommunication.
+Une somme totale de sept millions quatre cent soixante douze mille six cent quarante trois (7.472.643) francs cta, représentant le montant du principal et des frais de transfert, sera mandatée au nom du directeur de la BIAO à Lomé, chargé des opérations dudit virement.
+La dépense est imputable au budget général, chapitre 1, article 9, exercice 1967.
