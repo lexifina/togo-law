@@ -1,0 +1,7 @@
+# Texte
+N° 62-D-VP-MFEP-MF-FA du 5-2-64 — Est autorisé le paiement à M. Abdou-Raouf Issaka, régisseur de la caisse d'avance de l'ambassade de la République togolaise en Allemagne Pédérale, 53-Bonn, Friedrich-Wilhelm-Strasse 19, — son compte n° 196.331 ouvert à Dresdner Bank Muster Platz 1-3 Bonn, de la somme de un million deux cent soixante-dix mille deux cent dix-neuf (1.270.219) francs cfa ou vingt mille cinq cent quatre-vingt-sept Deutsch Marks, deux Pfennigs (DM. 20.587,02) représentant le montant des justifications produites admises en régularisation.
+Une somme de un million deux cent quatre-vingt-deux mille cinq cent soixante-sept (1.282.567) francs cfa, représentant le montant des justifications de dépenses admises en régularisation à mandater au profit du régisseur conformément aux termes de l'article 1er ci-dessus et les frais de virement sur Bonn s'élevant à douze mille trois cent quarante-huit (12.348) francs cfa, sera mandatée par les soins du service des finances de la République togolaise à Lomé au nom de la Banque de l'Afrique occidentale à Lomé, chargée du virement sur Bonn.
+La dépense correspondante est imputable au budget général du Togo, exercice 1963, chapitres 7, 10 et 11, articles 1 et 6.
+Nomination
+N° 63-D-VP-MFEP-MF-FA du 5-2-64. — M. Kpatcha Albert, premier questeur à l'Assemblée nationale, est nommé régisseur de la caisse d'avance créée par l'arrêté n° 16-MF du 27 février 1957.
+Engagements
