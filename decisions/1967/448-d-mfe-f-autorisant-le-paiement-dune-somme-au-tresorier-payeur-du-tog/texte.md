@@ -1,0 +1,3 @@
+# Texte
+N° 448-D-MFE-F du 12-8-67 — Est autorisé le paiement de la somme de deux mille sept cent trente (2.730) francs suisses soit environ cent cinquante six mille deux cent trente et un (156.231) francs cfa, au nom du trésorier-payeur du Togo pour régulariser le paiement effectué par anticipation en faveur de l'organisation internationale de police criminelle (INTERPOL), à son compte n° 31.899 chez Crédit Lyonnais à Genève (Suisse), au titre de la contribution du Togo pour l'année 1967 au budget de cet organisme.
+La dépense est imputable au budget général du Togo, exercice 1967, chapitre 39, article 3, paragraphe 2.
