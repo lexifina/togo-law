@@ -1,0 +1,4 @@
+# Texte
+No 82-INT-STCS du 9-12-68 — Est approuvée l'annulation de crédit aux chapitre et article ci-après du budget primitif de la circonscription de Lomé, exercice 1968 :
+6 JOURNAL OFFICIEL DE LA REPUBLIQUE TOGOLAISE 1er Janvier 1969
+| Chapitre II — Service d'administration régionale (personnel) — | Article 3 — Indemnités, gratifications et remboursement de frais | 38.750 | | --- | --- | --- | | Sont approuvées les ouvertures de crédits aux chapitres et articles ci-après du budget primitif de la circonscription de Lomé, exercice 1968 : | | | | Chapitre II — Service d'administration régionale (personnel) | Article 2 — Salaire du personnel non titulaire | 4.000 | | Chapitre III — Service d'administration régionale (matériel) | Article 2 — Frais de bureau | 20.000 | | Chapitre III — Services sociaux (personnel) — | Article 1 — Enseignement et sports | 14.750 | | 38.750 | | |
