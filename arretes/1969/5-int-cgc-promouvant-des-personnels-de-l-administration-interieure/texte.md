@@ -1,0 +1,18 @@
+# Texte
+No 5-INT-CGC du 15-1-69 — Les personnels du corps des gardiens de circonscription dont les noms suivent sont nommés aux grades ci-après et pour compter du 1er janvier 1969 :
+Pour le grade d'adjudant
+Les mdl-chefs :
+Zoland Emmanuel n° mle 131 échelon 1 — indice 900 Karoh Paul n° mle 176 échelon 1 — indice 900 Kataore Alon n° mle 013 échelon 3 — indice 1050 Awidjolo Fao n° mle 025 échelon 2 — indice 950
+Pour le grade de maréchal-des-logis-chefs
+Les ex-sgts-chefs :
+Teby Mélibé n° mle 260 échelon 2 — indice 750 Agboto Thomas n° mle 261 échelon 2 — indice 750 Konto Gnandé n° mle 312 échelon 3 — indice 800 Le m-d-l :
+Bodjona Miza Nicolas n° mle 211 échelon 1 — indice 700
+Pour le grade de maréchal-des-logis
+Les 1re classe :
+Awissoba Tchao n° mle 027 échelon 5 — indice 650 Medjamna Yemsa n° mle 018 échelon 5 — indice 650
+Pour le grade de gardien de 1re classe
+Les 2e classe :
+Hanto Atchaholo n° mle 023 échelon 6 — indice 500 Ayao Aboflan n° mle 022 échelon 6 — indice 500 Batokobagnan Etienne n° mle 042 échelon 6 — indice 500 Lémon Bossiké n° mle 063 échelon 6 — indice 500 Evalo Eko n° mle 044 échelon 6 — indice 500 Lagba Katahouéla n° mle 062 échelon 6 — indice 500 Yélo Aréba n° mle 050 échelon 6 — indice 500 Ariko Adjaou n° mle 039 échelon 6 — indice 500 Amiganvi Robert n° mle 054 échelon 6 — indice 500 Badictéba Hountokoula n° mle 040 échelon 6 — indice 500 Douti Oyou n° mle 043 échelon 6 — indice 500 Batoma Yodi n° mle 041 échelon 6 — indice 500 Lilan M'Bikou n° mle 059 échelon 6 — indice 500 Lakougnon Bitantourou n° mle 061 échelon 6 — indice 500 Lamboni Kolani n° mle 060 échelon 6 — indice 500 Biyao Simon Kérim n° mle 056 échelon 6 — indice 500 Dadjo Paul n° mle 084 échelon 6 — indice 500 Namiyabé Yombo n° mle 100 échelon 6 — indice 500 Tchati Sambéri n° mle 112 échelon 5 — indice 450 Angba Alassane n° mle 071 échelon 5 — indice 450 Douti Laré n° mle 086 échelon 5 — indice 450 Aboudé Laouté n° mle 073 échelon 5 — indice 450 Yao Kokou Yakan n° mle 114 échelon 5 — indice 450 Nika Miza n° mle 102 échelon 5 — indice 450 Middi Noufougou n° mle 099 échelon 5 — indice 450 Sanwogou Lamboni n° mle 106 échelon 5 — indice 450 Dari Djambjarou n° mle 083 échelon 5 — indice 450 Madomwé Nabiloua n° mle 125 échelon 5 — indice 450 Akou N'Da n° mle 076 échelon 5 — indice 450 Kadanga Kaina n° mle 092 échelon 5 — indice 450
+Kombaté Kolani n° mle 095 échelon 5 — indice 450 Atana Kpajakou n° mle 069 échelon 5 — indice 450 Alandja Ali n° mle 075 échelon 5 — indice 450 Daguissim Djato n° mle 082 échelon 5 — indice 450 Kombaté Akara n° mle 090 échelon 5 — indice 450 Agossou Hounssou n° mle 119 échelon 5 — indice 450 Ablou Tchao n° mle 120 échelon 5 — indice 450 Ayéna Gbessi Ferdinand n° mle 116 échelon 5 — indice 450 Mensah Essé n° mle 126 échelon 5 — indice 450 Kpélou Mathias n° mle 256 échelon 4 — indice 420 Lamboni Koissi n° mle 146 échelon 4 — indice 420 Lawson Latté Gilbert n° mle 147 échelon 4 — indice 420 Dongawa Kayo n° mle 161 échelon 4 — indice 420 Aduayom Kangni Joseph n° mle 158 échelon 4 — indice 420 Ahador Doumlémé n° mle 156 échelon 4 — indice 420 Kérim Arimiyaou n° mle 190 échelon 3 — indice 395 N'Da Roger n° mle 207 échelon 3 — indice 395 Léméga Kounlété Pierre n° mle 227 échelon 3 — indice 395 Nayo Kossi Lucas n° mle 230 échelon 3 — indice 395 Boare Kombaté n° mle 182 échelon 3 — indice 395 Adjassihoun Kossi n° mle 241 échelon 2 — indice 360 Amissou Sambo n° mle 242 échelon 2 — indice 360 Adabrah Komi Blaise n° mle 243 échelon 2 — indice 360.
+Le traitement des intéressés reste imputable au chapitre 14 — article 5 — paragraphe 3 du budget général.
+Rappel à l'activité
