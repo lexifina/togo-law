@@ -1,0 +1,4 @@
+# Texte
+N° 316-D/MFE/F du 5-5-69 — Est autorisé le paiement par virement en faveur de la Société Philips Telecommunicatie Industrie, à son compte tenu chez la Rotterdamsche Bank N.V. à Amsterdam (Pays-Bas), de la somme de vingt et un mille huit cent trente sept florins hollandais cinquante sept cents (FH 21.837,57) soit un million quatre cent quatre vingt douze mille cent soixante et un (1.492.161) francs cfa, au titre de paiement des 10 % sur la valeur d'une commande de câbles et matériel téléphoniques pour l'extension du réseau de Lomé selon lettre de garantie n° 774-MFE du 28 août 1968.
+Cette somme sera mandatée au nom du trésorier-payeur en couverture du règlement effectué par la Banque Centrale des États de l'Afrique de l'Ouest (BCEAO) à Lomé.
+La dépense est imputable au budget général, chapitre 1, article 9, exercice 1969.
