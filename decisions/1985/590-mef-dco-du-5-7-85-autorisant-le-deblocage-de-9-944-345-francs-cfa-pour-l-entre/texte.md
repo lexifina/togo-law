@@ -1,0 +1,3 @@
+# Texte
+Décision n° 590/MEF/DCO du 5-7-85 — Il est mis à la disposition du ministre du plan et de l'industrie un crédit de neuf millions neuf cent quarante-quatre mille trois cent quarante cinq (9.944.345) francs, en vue de couvrir le coût annuel du contrat d'entretien de l'immeuble qui abrite la direction de la statistique et le centre national d'étude et de traitement informatique.
+La dépense est imputable sur le budget général, gestion 1985, section 07, chapitre 61, article 07-00, paragraphe 99 (dépenses imprévues de matériel) et fera l'objet de procédure simplifiée au niveau de l'engagement.
