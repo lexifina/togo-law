@@ -1,0 +1,2 @@
+# Texte
+No 215-56/F. du : 8 mars 1956. — Le budget primitif de la Circonscription administrative de Sokodé, pour l'exercice 1956, est arrêté en recettes et en dépenses à la somme de Douze Millions Cinq Cent Quatre-Vingt Mille Cinq Cents Francs (12.580.500). Les arrêtés n°s 98-56/F. et 158-56/F. des 3 et 23 février 1956, portant autorisations spéciales de dépenses pour les mois de janvier et de février 1956, sont abrogés.
