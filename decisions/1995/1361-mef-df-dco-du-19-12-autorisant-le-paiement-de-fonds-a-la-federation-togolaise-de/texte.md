@@ -1,0 +1,3 @@
+# Texte
+Décision n° 1361/MEF/DF/DCO du 19/12/95. - Il est mis à la disposition du Directeur Général du Trésor et de la Comptabilité Publique, un crédit de TROIS MILLIONS (3.000.000) de Francs CFA en régularisation de l'ordre du paiement n° 1142 du 22 - 09 - 95, représentant les fonds mis à la disposition de la Fédération Togolaise de Football pour l'organisation du Match AGAZA contre MALIDI de TANZANIE.
+La dépense est imputable sur le budget général Gestion 1995, Section 09, Chapitre 92, Article 00-00, Paragraphe 65 (Equipes Nationales et Clubs engagés dans les Compétitions Internationales) et fera l'objet de procédure simplifiée au niveau de l'engagement.
