@@ -1,0 +1,2 @@
+# Texte
+No 530 F. — Par arrêté du Commissaire de la République au Togo p. i. pris en conseil d'administration le : 18 septembre 1945. — Le compte définitif des recettes et des dépenses du budget local, pour l'exercice 1944 est arrêté comme suit : Recouvrements effectués 101.411.815,70 Dépenses effectuées 84.846.353,30 Excédent des recouvrements sur les dépenses à verser à la caisse de réserve 16.565.462,40
