@@ -1,0 +1,7 @@
+# Texte
+N° 81-D-MF-MEN du 27-1-67 — Une subvention de 139.999 francs (cent trente neuf mille neuf cent quatre-vingt dix-neuf francs) est accordée à la mission catholique du Togo pour servir de paiement de nourriture, habillement et fournitures scolaires à ses élèves bénéficiaires de bourses d'études du second degré pour la période du quatrième trimestre 1966 (octobre-novembre-décembre).
+La dépense est imputable au budget général de la République togolaise — exercice 1966, chapitre 40, article 1.
+N° 82-D-MF-MEN du 27-1-67 — Une subvention de 79.980 francs cfa (soixante-dix-neuf mille neuf cent quatre-vingts francs cfa) soit 1599,6 FF (mille cinq cent quatre-vingt dix-neuf FF soixante centimes) est accordée à l'office de coopération et d'accueil universitaire à Paris en vue de paiement des allocations scolaires de décembre 1966 d'un nouvel étudiant-boursier du Togo en France suivant détails ci-après :
+| Bourse cat. E | Allocations brutes : 35.000 x 1 | 35.000 | | --- | --- | --- | | Prestations tarifées à 40% | 35.000 x 40 | 14.000 | | | 100 | | | Total | | 49.000 | | Frais fonctionnement office à 2% | 49.000 x 2 | 980 | | | 100 | | | Equipement de trousseau : | 30.000 | | | Total | | 79.980 CFA ou 1.599,6 FF |
+Le montant de cette subvention sera mandaté par les soins du service des finances du Togo au profit de l'agent comptable de l'office de coopération et d'accueil universitaire de Paris — compte chèque postal Paris 906141.
+La dépense est imputable au budget général du Togo, exercice 1966 — chapitre 40, article 1.
