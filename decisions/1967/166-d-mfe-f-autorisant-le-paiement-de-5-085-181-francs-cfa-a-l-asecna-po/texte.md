@@ -1,0 +1,3 @@
+# Texte
+N° 166-D-MFE-F du 1-3-67 — Est autorisé le paiement, à l'ordre de l'agence pour la sécurité de la navigation aérienne en Afrique et à Madagascar dite « ASECNA », à son compte n° 9,270,142 U.T.B — Lomé, de la somme de cent un mille sept cent trois francs français soixante et un centimes (101.703,61) FF, soit : cinq millions quatre vingt cinq mille cent quatre vingt et un (5.085.181) francs cfa, représentant la participation du Togo au budget de la dite agence, versement 1er trimestre 1967, au titre de l'article 2 de la convention de St-Louis-Sénégal.
+La dépense est imputable au budget général du Togo, exercice 1967, chapitre 39, article 4.
