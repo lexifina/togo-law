@@ -1,0 +1,3 @@
+# Texte
+N° 538-D-MFE-F du 18-9-68 — Est autorisé le paiement à l'ordre de l'agent comptable du bureau d'études des postes et télécommunications d'Outre-Mer, à son compte courant postal n° 9042-16 Paris, de la somme de mille huit cent soixante quinze (1.875) francs français soit quatre vingt treize mille sept cent cinquante (93.750) francs cfa représentant les frais de scolarité des mots de mai et juin 1968 des agents des P.T.T. et étudiants togolais en stage au centre d'enseignement supérieur des postes et télécommunications de Toulouse.
+La dépense est imputable au budget général, exercée 1968, chapitre 42, article 7.
