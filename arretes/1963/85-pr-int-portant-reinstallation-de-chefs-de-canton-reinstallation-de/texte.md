@@ -1,0 +1,8 @@
+# Texte
+No 85/PR/INT du 5-7-63. — Sont et demeurent rapportés les arrêtés n°s 230 du 30 septembre 1959, 234 du 2 octobre 1959, 63 du 10 mars 1960, 75 du 7 avril 1960, 79 du 15 avril 1960, 128 du 25 août 1961, 140 du 4 septembre 1961 et 98 du 21 août 1962 portant destitution et nomination de différents chefs de canton de la circonscription de Dapango.
+Est constatée et reconnue officiellement la nomination ou la réintronisation coutumière de :
+M.M. Sambiani Matéyendou, comme chef du canton de Bombouaka Tambaté Kombaté, comme chef du canton de Nanergou Djaba Sanwogou, comme chef du canton de Nakitindi-Laré-Est. Labiediédo Yenham, comme chef du canton de Kantindi Dambré Konbongou, comme chef du canton de Warkambou Sambiani Djakpéré, comme chef du canton de Mandouri Tiem Kombaté, comme chef du canton de Pana Gnoame Kolani, comme chef du canton de Bidjenga Lamboni Namdouk Kombaté, comme chef du canton de Namoudjoga.
+Les chefs de canton ci-après désignés percevront les indemnités annuelles suivantes :
+M.M. Sambiani Matéyendou, Bombouaka. . . P.M. Tambaté Kombaté, Nanergou. . . . 60.000 Djaba Sanwogou, Nakitindi-Laré-Est. 60.000 Labiediedo Yenham, Kantindi. . . . 48.000 Barnabé Toitre, Nano. . . . . . 60.000 Sanwogou Kombaté, Tamongue. . . 48.000 Gbengbetane Namoune, Bogou. . . 48.000 Dambré Konbongou, Warkanbou. . . 48.000 Sambiani Djakpéré, Mandouri. . . 60.000 Tiem Kombaté, Pana. . . . . . 48.000 Gnoame Kolani, Bidjenga . . . . 64.000 Lamboni Namdouk Kombaté, Namoudjoga . . . 144.000
+Ces indemnités sont imputables au budget général exercice 1963, chapitre 12, article 6.
+Le présent arrêté prendra effet pour compter de la date de prise de commandement des intéressés.
