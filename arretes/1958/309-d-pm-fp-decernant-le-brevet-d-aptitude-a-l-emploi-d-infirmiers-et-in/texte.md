@@ -1,0 +1,2 @@
+# Texte
+N° 309/D/PM-FP. du : 26 avril 1958. — Le brevet d'aptitude à l'emploi d'infirmiers et infirmières de l'assistance médicale du Togo est décerné aux élèves de l'école des infirmiers et infirmières de Lomé, reçus à l'examen de sortie de la promotion 1956-1958, dont les noms suivent, par ordre de mérite : 1° Sanoussi Mourani 2° Nagou Charles 3° Idrissou Assoumanou 4° Agbobada Antoine Joseph 5° Ahadji Jonathan 6° Dossou Michel (Reinhold Damienne 7° ex aequo (Djato Maman 9° Djato Nadjindo 10° Katanga Ako Ignace.
