@@ -1,0 +1,7 @@
+# Texte
+No 204-MFAE-F-FR. du :
+16 octobre 1961. — Il est attribué sur les fonds de la caisse locale de retraites du Togo, à Mme veuve Aquéreburu Santéwa Veronica (née Attissou) épouse de M. Aquéreburu François, moniteur principal de 2e classe de l'enseignement (indice 440, pourcentage 56%) en retraite, décédé à Lomé, le 25 mars 1960, une pension de veuve au taux annuel de cinquante deux mille deux cent vingt (32.220) francs c.f.a. pour compter du 1er avril 1960.
+Il est également alloué sur les fonds de la caisse locale de retraites du Togo à chacun des orphelins ci-après désignés une pension fixée à dix mille quatre cent quarante quatre (10.444) francs c.f.a. l'an pour compter du 1er avril 1960 :
+Aquéreburu Paix Akpéyé Ahliba, née le 8 juin 1943 » Hyppolite Koffi Ahlin, né le 13 août 1948 » Ahliba Patience, née le 2 février 1955 » Kokou Missimawu Samuel, née le 23 juillet 1958
+En vertu de l'article 23 paragraphe 8 du décret du 29 mars 1954, les pensions attribuées aux enfants ci-dessus désignés ne peuvent pas au total être inférieures au montant des avantages familiaux dont aurait bénéficié leur père.
+Payables jusqu'à l'âge de 21 ans révolus des enfants, les pensions d'orphelins accordées ci-dessus seront versées entre les mains de M. Aquéreburu Emmanuel, chargé de l'administration des biens et de la tutelle des orphelins mineurs du de cujus, ainsi que le montant des arrérages de pension dus à M. Aquéreburu François pendant les mois de janvier, février et mars 1960.
