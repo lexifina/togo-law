@@ -1,0 +1,4 @@
+# Texte
+No 367-D-VP-MFE-F du 7-6-66 — Est autorisé le paiement par virement au compte de la Philips Télécommunicatie Industrie, tenu chez la Rotterdamse Bank N.V. à Amsterdam (Pays-Bas), de la somme de cinq mille cinq cent quatre-vingt dix florins néerlandais soixante quinze centimes (Fl.N. 5.590.75) soit trois cent quatre-vingt mille cent soixante-onze (380.171) francs cfa, représentant les 10% de la valeur des câbles, accessoires et divers outils importés à Lomé pour les travaux de modernisation du réseau téléphonique du Togo.
+Une somme totale de trois cent quatre-vingt quatre mille neuf cent soixante et un (384.961) francs cfa, représentant le montant du principal et les frais de transfert sera mandatée au nom du directeur de la BIAO à Lomé, chargé des opérations dudit virement.
+La dépense est imputable au budget général du Togo, chapitre 1, article 9, exercice 1966.
