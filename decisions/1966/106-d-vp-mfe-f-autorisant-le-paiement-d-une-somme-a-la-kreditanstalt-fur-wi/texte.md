@@ -1,0 +1,4 @@
+# Texte
+No 106-D-VP-MFE-MF-F du 23-2-66 — Est autorisé le paiement par virement télégraphique à l'ordre de la société « Kréditanstalt Für Wiederaufbau », à son compte n° 10-1555 à la Deutsche Bundesbank Francfort-sur-le-Main en Allemagne, de la somme de 301.137,76 deutsche marks soit dix huit millions quatre cent vingt neuf mille six cent trente et un (18.429.631) francs cfa pour paiement des intérêts et commission d'engagement à l'échéance du 31 décembre 1965 dus au titre de l'emprunt consenti à la République togolaise suivant contrat en date du 11 juillet 1963.
+Une somme de dix huit millions six cent trente huit mille cinq cent dix (18.638.510) francs cfa, représentant le montant du principal et les frais de virement télégraphique, sera mandatée au nom du directeur de la BIAO-Lomé, chargé des opérations de virement des devises sur l'Allemagne.
+La dépense est imputable au budget général de la République togolaise, chapitre 1er, article 7, exercice 1965.
