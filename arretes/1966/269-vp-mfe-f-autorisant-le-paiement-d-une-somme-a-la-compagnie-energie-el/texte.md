@@ -1,0 +1,68 @@
+# Texte
+No 269-VP-MFE-F du 11-7-66 — Est autorisé le mandat au profit de la compagnie énergie électrique du Togo (CEET), de la somme de cinq millions neuf cent treize mille cent cinquante (5.913.150) francs au titre de remboursement des taxes perçues sur le gas oil consommé à la centrale d'énergie électrique du Togo pendant les mois de mars et avril 1966.
+Soit : Mois de mars 399.120 litres Mois d'avril 389.300 litres 788.420 litres a — Droit fiscal d'entrée perçu sur le gas-oil : 788.420 litres x 4,50 le litre 3.547.890 b — Taxe perçue au profit du fonds routier sur la vente du gas oil : 788.420 litres x 3 2.365.260 Total 5.913.150
+La dépense est imputable au budget général du Togo, exercice 1966, chapitre 34, article 3.
+No 419-D-VP-MFE-F du 11-7-66 — Est autorisé le mandat au profit du centre régional de formation pour équipement lourd à Lomé, de la somme de deux millions (2.000.000) de francs cfa à virer à son compte CH
+9833 BNCI-Lomé, à titre de subvention de la République togolaise au budget de fonctionnement de cette institution.
+La dépense est imputable au budget général du Togo, chapitre 37, article 4, paragraphe 2, exercice 1966.
+No 437-D-VP-MFE-F du 20-7-66 — Est autorisé le paiement par virement en faveur du secrétariat du conseil et du comité d'association des E.A.M.A., de la somme de cent soixante sept mille six cents (167.600) francs belges soit huit cent vingt six mille deux cent soixante-huit (826.268) francs cfa, à son compte n° A 00.306.089 — Banque de Bruxelles, 2, rue de la Régence Bruxelles, représentant le montant de la contribution du Togo pour l'année 1965 à cet Organisme.
+Une somme de huit cent trente quatre mille huit cent quatre vingt un (834.881) francs cfa, représentant le montant de la contribution et les frais de virement et commission sera mandatée au nom du directeur de l'U.T.B. — Lomé, chargé des opérations de virement sur Bruxelles.
+La dépense est imputable au budget général du Togo, exercice 1965, chapitre 37, article 3, paragraphe 2.
+No 450-D-VP-MFE-F du 28-7-66 — Est autorisé le paiement par virement au profit du bureau de l'assistance technique des Nations Unies à Lomé, à son compte « U.N. D.P. Contributions account n° 8194 BNCI », de la somme de 17.400 dollars EU, soit quatre millions deux cent soixante trois mille (4.263.000) frs cfa, au titre de la contribution année 1966 du gouvernement togolais aux dépenses locales de fonctionnement dans le cadre du programme du fonds spécial des Nations Unies, pour la réalisation des études du développement agricole de la région de la Kara.
+La dépense est imputable au budget d'investissement, gestion 1966, chapitre 9, article 1, paragraphe 2, rubrique b.
+No 451-D-VP-MFE-F du 28-7-66 — Est autorisé le paiement par virement en faveur du haut-commissariat aux réfugiés — Palais des Nations à Genève, de la somme de cinq cent mille (500.000) francs cfa au titre de la contribution du Togo pour l'année 1965.
+Une somme de cinq cent cinq mille cinq cent trente (505.530) francs cfa, représentant le montant de la contribution, les frais de virement et commission sera mandatée au nom du directeur de l'UTB — Lomé, chargé des opérations de virement sur Genève, opérations du virement sur Genève.
+La dépense est imputable au budget général du Togo, exercice 1965, chapitre 37, article 3, paragraphe 1.
+No 453-D-VP-MFE-F du 28-7-66 — Est autorisé le mandatement au profit du centre d'enseignement technique de Lomé, de la somme de sept cent mille (700.000) francs pour faire fonctionner son restaurant communautaire.
+La somme sera mandatée au nom du directeur du centre et versée au compte n° 106 au trésor public à Lomé.
+La dépense sera imputée au budget général du Togo, chapitre 41, article 2 en dépassement de crédits, et sera régularisée lors du prochain collectif exercice 1966.
+Engagement
+No 439 bis-D-VP-MFE-IM du 20-7-66 — M. Djokpé Ayao Benjamin, titulaire du CEPE, est engagé comme agent permanent de 2e catégorie échelle A, en qualité de plançon en remplacement de M. Abbey Augustin, démissionnaire, pour servir à l'inspection des services administratifs et financiers.
+Son salaire sera imputé sur le chapitre VIII, article 16 du budget général.
+La présente décision prendra effet pour compter de la date de sa signature.
+Mise en début
+No 297-VP-MFE-F du 28-7-66 — Sont déclarés en début envers la République togolaise de la somme de trois cent soixante-dix-huit livres trois shillings dix-pence (378-3-10) nigériennes, soit deux cent cinquante-neuf mille soixante et un (259.061) francs cfa, les agents ci-après désignés, anciennement chargés des comptabilités de la mission diplomatique togolaise à Lagos (Nigeria) :
+1. — M. Atikossie Etienne, adjoint administratif de 1re classe 2e échelon — 372-10-6 livres nigériennes, soit deux cent cinquante-cinq mille cent soixante-dix-neuf (255.179) francs cfa ; 2. — M. Armatsoé Georges, agent permanent — 5-13-4 livres nigériennes, soit trois mille-huit cent quatre-vingt-deux (3.882) francs cfa.
+Un ordre de recette sera émis à l'encontre des intéressés au titre du budget général, exercice 1965, paragraphe 4, ligne 55a (produits divers et accidentels).
+Le budget général comblera le déficit de caisse par l'émission d'un mandat au nom du trésorier-payeur du montant total du début imputable au chapitre 34, article 6, exercice 1965 (dépenses imprévues).
+Le directeur des finances et le trésorier-payeur sont chargés, chacun en ce qui le concerne, de l'exécution du présent arrêté.
+No 298-VP-MFE-F du 28-7-66 — M. Médétognon-Teza Théophile, agent permanent de 3e catégorie échelle C, en service à l'agence spéciale d'Anécho, est déclaré en début envers la République togolaise de la somme de vingt-deux mille deux cents (22.200) francs cfa, représentant le détournement constaté suivant rapport en date du 14 juin 1966 de l'inspection des services administratifs et financiers.
+Un ordre de recette sera émis à l'encontre de l'intéressé au titre du budget général, exercice 1965, paragraphe 4, ligne 55a (produits divers et accidentels).
+Le directeur des finances et le trésorier-payeur sont chargés, chacun en ce qui le concerne, de l'exécution du présent arrêté.
+Rôles
+No 273-MFE-CD du 26-7-66 — Sont approuvés et rendus exécutoires les rôles exercice 1966 ci-après :
+| Numéros des rôles | AGENCES | NATURE DES CONTRIBUTIONS | MONTANT DES ROLES | TOTAL | | --- | --- | --- | --- | --- | | 119 | Com. Tsévié | BUDGET COMMUNAL | | | | | | Taxe civique 198.720 C/A. à/taxe civique 19.872 | 218.592 | | | 120 | Com. Tsévié | Taxe civique 1.181.280 C/A. à/taxe civique. 118.128 | 1.299.408 | 1.518.000 | | | | BUDGET DE CIRCONSCRIPTION | | | | 121 | Circ. Niamtougou | Taxe civique | 22.400 | 22.400 | | | | Total | | 1.540.400 |
+La date de mise en recouvrement des rôles ci-dessus s'élevant à la somme de un million cinq cent quarante mille quatre cents francs est fixée au 1er août 1966.
+No 274-MFE-CD du 26-7-66 — Est rendu exécutoire l'état de constatation pour servir à la perception de la taxe sur les transactions, exercice 1966 ci-après :
+| Numéro de l'état | AGENCE | NATURE DES CONTRIBUTIONS | MONTANT DE L'ETAT | TOTAL | | --- | --- | --- | --- | --- | | 1 ! | Lomé | BUDGET GENERAL Taxe sur les transactions. | 964.861 | 964.861 |
+No 275-MFE-CD du 26-7-66 — Sont pris en charge les rôles de régularisation exercice 1966 ci-après :
+| Numéros des rôles | AGENCES | NATURE DES CONTRIBUTIONS | MONTANT DES ROLES | TOTAL | | --- | --- | --- | --- | --- | | | | BUDGET GENERAL | | | | 116 | Anécho | Taxe progressive | 18.113 | | | • | Tabligbo | Taxe progressive | 3.625 | | | • | Tsévié | Taxe progressive | 42.545 | | | 117 | Nuaija | Taxe progressive | 4.244 | 64.283 | | • | Akpougo | Taxe progressive | 6.635 | | | • | Palimé | Taxe progressive | 10.645 | | | • | Atakpamé | Taxe progressive | 98.928 | | | 118 | Sokodé | Taxe progressive | 133.282 | 120.452 | | • | Mango | Taxe progressive | 27.675 | | | • | Lama, Kara | Taxe progressive | 12.726 | | | • | Bafilo | Taxe progressive | 1.085 | | | • | Niamtougou | Taxe progressive | 3.615 | | | • | Bassari | Taxe progressive | 18.626 | | | • | Kandé | Taxe progressive | 2.823 | | | • | Pagouda | Taxe progressive | 3.223 | | | • | Dapango | Taxe progressive | 20.685 | | | | | | 223.740 | 408.475 | | | | Total | | 408.475 |
+No 276-MFE-CD du 26-7-66 — Sont pris en charge les rôles de régularisation exercice 1966 ci-après :
+| Numéros des rôles | AGENCES | NATURE DES CONTRIBUTIONS | MONTANT DES ROLES | TOTAL | | --- | --- | --- | --- | --- | | 107 | Anécho | BUDGET GENERAL | | | | | Tabligbo | Taxe progressive | 15.716 | | | | Tsévié | Taxe progressive | 3.600 | | | | | Taxe progressive | 4.668 | 23.984 | | 108 | Nuatja | Taxe progressive | 400 | | | | Palimé | Taxe progressive | 24.853 | | | | Atakpamé | Taxe progressive | 71.742 | | | | Akpesap | Taxe progressive | 5.167 | 102.162 | | 109 | Sokodè | Taxe progressive | 19.235 | | | | Bafilo | Taxe progressive | 180 | | | | Kapdé | Taxe progressive | 12.136 | | | | Pagouta | Taxe progressive | 4.278 | | | | Baspari | Taxe progressive | 9.174 | | | | Marigo | Taxe progressive | 938 | | | | Lama-Kara | Taxe progressive | 8.802 | | | | Daparigo | Taxe progressive | 51.077 | 105.820 | | | | | | 231.966 | | | | Total | | 231.966 |
+No 277-MFE-CD du 26-7-66 — Sont pris en charge les rôles de régularisation exercice 1966 ci-après :
+| Numéros des rôles | AGENCES | NATURE DES CONTRIBUTIONS | MONTANT DES ROLES | TOTAL | | --- | --- | --- | --- | --- | | BUDGET GENERAL | | | | | | 110 | Circ. Tabligbo | I.G.R. | 10.748 | | | 111 | Circ. Tabligbo | Patentes. | 315.962 | | | 112 | Circ. Tsévié | Patentes. | 252.383 | | | 113 | Com. Palimé | Taxe a/armes perfectionnées | 1.000 | 580.093 | | BUDGET COMMUNAL | | | | | | 114 | Com. Tsévié | Patentes. | 119.066 | | | | | C/A. S/patentes. | 7.766 | | | 115 | Com. Palimé | Taxe a/la valeur locative. | 251.519 | 378.351 | | | | Total | | 958.444 |
+394 JOURNAL OFFICIEL DE LA REPUBLIQUE TOGOLAISE 16 Août 1966
+N° 278-MFE-CD du 26-7-66 — Sont pris en charge les rôles de régularisation exercice 1966 ci-après :
+| Numéros des rôles | AGENCE | NATURE DES CONTRIBUTIONS | MONTANT DES ROLES | TOTAL | | --- | --- | --- | --- | --- | | BUDGET GENERAL | | | | | | 100 | Com. Lomé | Taxe progressive | 38.063.300 | | | | | Versement forfaitaire | 807.870 | | | 101 | Com. Lomé | B. I. C. | 5.402.500 | | | | | Taxe progressive | 9.250 | | | 102 | Circ. Lomé | Patentes | 1.700 | | | | | Licences | 2.000 | | | | | BUDGET COMMUNAL | 3.700 | 44.286.620 | | 100 | Com. Lomé | Taxe civique | 1.209.656 | | | 101 | | Patentes | 42.000 | | | 103 | | C/A. 2/patentes | 17.300 | | | | | Licences | 2.000 | | | | | C/A. 3/licences | 400 | | | | | Total | 112.700 | 1.364.356 | | | | | | 45.650.976 |
+N° 279-MFE-CD du 26-7-66 — Sont pris en charge les rôles de régularisation exercice 1966 ci-après :
+| Numéros des rôles | AGENCES | NATURE DES CONTRIBUTIONS | MONTANT DES ROLES | TOTAL | | --- | --- | --- | --- | --- | | BUDGET GENERAL | | | | | | 104 | Azécho | Taxe progressive | 18.748 | | | | Tabligho | Taxe progressive | 6.000 | | | | Taéné | Taxe progressive | 31.080 | | | 105 | Nuatja | Taxe progressive | 2.620 | 55.828 | | | Palimé | Taxe progressive | 29.585 | | | | Atakpamé | Taxe progressive | 112.224 | | | | Akposso | Taxe progressive | 4.935 | | | 106 | Sokodé | Taxe progressive | 75.828 | 149.364 | | | Baggari | Taxe progressive | 24.508 | | | | Pagouda | Taxe progressive | 7.960 | | | | Bafilo | Taxe progressive | 3.865 | | | | Kikidé | Taxe progressive | 5.169 | | | | Lama-Kara | Taxe progressive | 11.204 | | | | Niamougou | Taxe progressive | 6.163 | | | | Mango | Taxe progressive | 34.711 | | | | Dapsago | Taxe progressive | 78.879 | | | | | Total | 248.287 | 453.479 | | | | | | 453.479 |
+MINISTÈRE DE LA JUSTICE, GARDE DES SCEAUX
+Représentants de l'État en justice
+No 19-MJ du 29-7-66 — M. Kekeh Ernest, chef de la circonscription administrative de Lama-Kara est désigné pour assurer la défense des intérêts de l'État dans l'affaire ministère public contre Katanga Kodowoa.
+No 20-MJ du 2-8-66 — Le capitaine Valot Georges adjoint au directeur des services des forces armées togolaises est désigné pour représenter la République togolaise devant le tribunal correctionnel de Lomé dans l'affaire ministère public contre Bodjona Antoine.
+Engagements
+No 35-D-MJ du 15-7-66 — M. Aliou Issaka, titulaire du BEPC, est engagé en qualité d'employé de bureau de 4è catégorie échelle A, pour servir au tribunal administratif.
+Le salaire de l'intéressé sera imputable au chapitre 16, article 8 du budget général.
+La présente décision aura effet pour compter de la date de signature.
+No 41-D-MJ du 29-7-66 — M. Nahm Tchougli Joseph est engagé en qualité d'employé de bureau permanent de 4è catégorie échelle A pour servir au tribunal de droit moderne de première instance — section de Dapango, en complément d'effectif.
+Le salaire de l'intéressé sera imputé au chapitre 16, article 6 du budget général.
+La présente décision aura effet pour compter de la date de signature.
+Changement d'imputation budgétaire
+No 36-D-MJ du 15-7-66 — La solde et les accessoires de solde des fonctionnaires du service judiciaire ci-après désignés seront désormais imputés sur les articles suivants du chapitre 16.
+Chapitre 16, article 5
+M. Adzinon Bonjlacc, commis d'administration 1re classe 1er échelon, précédemment rémunéré sur le 16-6-
+Chapitre 16, article 7
+M. Megnassan Hubert, greffier principal 1er échelon, juge de paix d'Anécho.
+M. Ayayi Théophile, adjoint administratif 2è classe 1er échelon, en service au tribunal coutumier de Lama-Kara tous deux respectivement à la charge du chapitre 16, articles 5 et 6.
+MINISTÈRE DE L'INTÉRIEUR
+Annulations et ouvertures de crédits
