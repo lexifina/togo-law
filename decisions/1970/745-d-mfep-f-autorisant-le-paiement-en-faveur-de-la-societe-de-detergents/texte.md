@@ -1,0 +1,2 @@
+# Texte
+N° 745-D/MFEP/F du 12-9-70. — Est autorisé le paiement en faveur de la société de détergents du Togo (SODETO) de la somme de trois millions soixante onze mille deux cent cinquante (3.071.250) francs représentant le quart de la part de la République togolaise dans ladite société. Le paiement sera effectué au compte n° 3245 UTB — Lomé de Me César Amorin à Lomé. La dépense est imputable au budget d'investissement, gestion 1970, titre III, chapitre 16, rubrique h.
