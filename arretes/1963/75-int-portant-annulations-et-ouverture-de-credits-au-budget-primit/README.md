@@ -1,0 +1,12 @@
+# Arrêté n° 75/INT portant annulations et ouverture de crédits au budget primitif de la commune d'Atakpamé, exercice 1963
+
+JOURNAL OFFICIEL 9È ANNÉE N° 240 du 1964-01-01, page 11.
+
+Journal officiel de la République togolaise: https://new.jo.gouv.tg/texte/arrete-n-75int-portant-annulations-et-ouverture-de-credits-au-budget-primitif-de-la-commune-datakpame-exercice-1963
+
+En vigueur / in force: 1964-01-01 (publication in the Journal officiel (default for regulatory acts)).
+
+| Fichier | Disposition |
+| --- | --- |
+| [preambule](preambule.md) | Préambule |
+| [art-001](art-001.md) | Article 1 |
