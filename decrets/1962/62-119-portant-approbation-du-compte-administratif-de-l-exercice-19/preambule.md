@@ -1,0 +1,4 @@
+# Préambule
+| No 62-119 du 11-9-62. — Le compte administratif de la commune de Lomé, exercice 1961, est approuvé et arrêté comme suit: | | | En recettes à la somme de : cent trente millions vingt sept mille cinq cent douze francs (130.027.512 francs); | | | En dépense à la somme de : cent douze millions cent soixante six mille six cent soixante treize francs (112.166.673 francs) laissant apparaître un excédent de recettes de : dix sept millions huit cent soixante mille huit cent trente neuf francs (17.860.839 francs) qui sera porté en recettes au budget additionnel de l'exercice 1962. | | | Sont approuvées l'annulation et l'ouverture de crédits ci-après énumérés, destinées à régulariser les dépassements de crédits constatés à certains postes budgétaires à la clôture de l'exercice. | |
+Annulation de Crédit
+Chapitre III — Sce d'Administration Municipale (Matériel)
