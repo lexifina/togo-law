@@ -1,0 +1,4 @@
+# Texte
+N° 65-44 du 12-3-65 — Le budget primitif de la chambre de commerce, d'agriculture et d'industrie pour l'exercice 1965 est approuvé et arrêté comme suit :
+A. Recettes — A la somme de soixante deux millions huit cent soixante dix mille francs (62.870.000 frs). a) Recettes ordinaires : à la somme de trente huit millions quarante mille francs (38.040.000 francs). b) Recettes extraordinaires : à la somme de vingt-quatre millions huit cent trente mille francs (24.830.000 francs).
+B. Dépenses — A la somme de soixante deux millions huit cent soixante-dix mille francs (62.870.000 francs). a) Dépenses ordinaires : à la somme de trente huit millions quarante mille francs (38.040.000 francs). b) Dépenses extraordinaires : à la somme de vingt-quatre millions huit cent trente mille francs (24.830.000 francs).
