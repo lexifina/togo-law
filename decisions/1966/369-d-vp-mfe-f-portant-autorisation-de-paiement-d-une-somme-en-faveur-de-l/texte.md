@@ -1,0 +1,4 @@
+# Texte
+No 369-D-VP-MFE-F du 7-6-66 — Est autorisé le paiement par virement en faveur de l'organisation des Nations Unies (O.N.U.) à son compte United Nations numéro 1 Account Federal Reserve Bank of New-York, 33 Liberty Street-New York, N.Y., de la somme de neuf millions neuf cent quatre vingt douze mille trois cent vingt cinq (9.992.325) francs cfa à titre de la contribution du Togo aux frais de fonctionnement de cet organisme pour l'année 1966.
+Une somme de dix millions quatre vingt dix neuf mille trois cent quatre vingt huit (10.099.388) francs cfa, représentant le montant de la contribution et les frais de virement et commission sera mandatée au nom du directeur, de la BIAO-Lomé, chargé des opérations de virement sur New-York.
+La dépense est imputable au budget général du Togo, exercice 1966, chapitre 37, article 3.
