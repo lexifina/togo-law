@@ -1,0 +1,4 @@
+# Texte
+N° 463-D-VP-MFE-F du 5-8-66. — Est autorisé le paiement par virement télégraphique en faveur du Parlement Européen, service des conférences, 19, rue Beaumont à Luxembourg, à son compte n° 130.321 auprès de la Sté Alsacienne de Banque à Strasbourg, de la somme de cinq cent mille (500.000) francs cfa à titre de contribution du Togo pendant l'année 1966 en vue de la participation de l'assemblée nationale togolaise au fonctionnement de la conférence interparlementaire entre la C.E.E. et les États Africains et Malgache associés.
+Une somme de cinq cent quatre mille cent quatre vingt dix (504.190) francs cfa, représentant le montant de la contribution, les frais de virement et de commission, sera mandatée au nom du directeur de la BIAO — Lomé, chargé de faire le virement.
+La dépense est imputable au budget général du Togo, chapitre 3, article 5, exercice 1966.
