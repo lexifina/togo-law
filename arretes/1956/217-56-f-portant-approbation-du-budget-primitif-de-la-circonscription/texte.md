@@ -1,0 +1,2 @@
+# Texte
+No 217-56/F. du : 8 mars 1956. — Le budget primitif de la Circonscription administrative de Mango pour l'exercice 1956, est arrêté en recettes et en dépenses à la somme de Six Millions Deux Cent Soixante Quinze Mille Francs (6.275.000). Les arrêtés n°s 100-56/F. et 164-56/F. des 3 et 23 février 1956, portant autorisations spéciales de dépenses pour les mois de janvier et de février 1956 sont abrogés.
