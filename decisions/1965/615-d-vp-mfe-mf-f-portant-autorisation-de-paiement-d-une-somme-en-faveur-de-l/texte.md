@@ -1,0 +1,4 @@
+# Texte
+No 615-D-VP-MFE-MF-F du 16-9-65. — Est autorisé le paiement par virement télégraphique en faveur de l'organisation de l'unité africaine. (OUA) à son compte no 0110 à la banque commerciale d'Ethiopie, Addis-Abeba, de la somme de vingt quatre mille quatre cent quatre vingt neuf dollars US. quatre vingts soit six millions (6.000.000) de francs cfa, à titre de la contribution du Togo au budget ordinaire de cet organisme pour l'année 1965.
+Une somme de six millions soixante huit mille trois cent neuf (6.068.309. —) francs cfa, représentant le montant de la contribution et les frais de virement télégraphique sera mandatée au nom du directeur de BIAO-Lomé, chargé des opérations dudit virement sur Addis-Abeba.
+La dépense est imputable au budget général du Togo, exercice 1965, chapitre 37, article 3, paragraphe 2.
