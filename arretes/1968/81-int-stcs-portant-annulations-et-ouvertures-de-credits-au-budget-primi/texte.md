@@ -1,0 +1,5 @@
+# Texte
+No 81-INT-STCS du 4-12-68 — Sont approuvées les annulations de crédits aux chapitres et articles ci-après du budget primitif de la commune de Sokodé, exercice 1968 :
+| Chapitre II — Service d'administration municipale (personnel) — | Article 2 — Salaire du personnel non titulaire | 50.000 | | --- | --- | --- | | Chapitre III — Service d'administration municipale (matériel) — | Article 3 — Achat et entretien du mobilier de bureau | 85.000 | | Chapitre V — Dépenses ordinaires de matériel et travaux d'entretien (matériel) — | Article 2 — Entretien et réparations des biens communaux | 40.000 | | Chapitre VII — Services sociaux (personnel) — | Article 3 — Dispensaires | 40.000 | | Chapitre X — Dépenses diverses — | Article 2 — Secours et assistance publique | 60.000 | | 275.000 | | |
+Est approuvée l'ouverture de crédit aux chapitre et article ci-après du budget primitif de la commune de Sokodé, exercice 1968 :
+| Chapitre XII — Autres dépenses extraordinaires — | Article 2 — Constructions nouvelles | 275.000 | | --- | --- | --- | | 275.000 | | |
