@@ -1,0 +1,19 @@
+# Texte
+N° 619-VP-MFE-MF-CR du 27-9-65 — Les pensions de veuve et d'orphelin concédées sur les fonds de la caisse locale de retraites du Togo aux ayants-cause de M. Acouetey Bernard, instituteur ordinaire de 1re classe du Togo, décédé le 3 mai 1953 sont revisées et fixées au taux de 590/0 des émoluments de base correspondant à l'indice local ancien 495/496 pour compter du 1er janvier 1961 et à l'indice nouveau 904 pour compter du 1er janvier 1962.
+Il est attribué sur les fonds de la caisse de retraites du Togo à Mme veuve Acouetey Madeleine Adjélé (née Laclé) une pension de veuve au taux annuel de cent huit mille neuf cent douze (108.912) francs pour compter du 1er janvier 1964.
+Il est également alloué sur les fonds de la même caisse à l'orphelin dénommé Emmanuel Messan, né le 20 mars 1945 une pension d'orphelin fixée à vingt et un mille sept cent quatre vingt-quatre (21.784) francs pour compter du 1er janvier 1964.
+Payable, jusqu'à l'âge de 21 ans révolus de l'enfant, la pension d'orphelin accordée à l'article 3 ci-dessus sera versée entre les mains de Mme Adjetey Véronique (née Acouetey) sage-femme, chargée de l'administration des biens et de la tutelle de l'orphelin mineur du de cujus.
+Les sommes déjà perçues par les intéressés au titre des pensions concédées sous le régime de la caisse locale de retraites du Togo seront déduites des arrérages des nouvelles pensions fixées par le présent arrêté.
+N° 620-VP-MFE-MF-CR du 27-9-65 — Une pension militaire d'ancienneté (pourcentage 510/0) au montant annuel de cent soixante dix-sept mille quarante-quatre (177.044) francs est attribuée sur les fonds de la caisse de retraites du Togo à M. Agba Kézié, maréchal des logis chef 4e échelon n° mle 1319 du corps du personnel de la Gendarmerie Mobile (indice 850) admis à la retraite.
+La date de l'entrée en jouissance de cette pension est fixée au 1er août 1965.
+Il est également attribué sur les fonds de la caisse de retraites du Togo à M. Agba Kézié, pour compter du 1er août 1965, une majoration pour famille nombreuse au taux de 100/0 de sa pension principale au titre de ses enfants (du 1er au 3e rang) ci-après désignés :
+Afiwoa, née le 16 mars 1945 Mewessino, née le 15 juillet 1946 Rose, née le 7 mars 1949.
+Le montant annuel de la majoration prévue ci-dessus est fixé à dix-sept mille sept cent quatre (17.704) frs pour compter du 1er août 1965.
+M. Agba Kézié pourra prétendre, pour compter du 1er août 1965, sur justification de ses droits, au bénéfice des allocations familiales au titre de ses enfants (du 4e au 12e rang) ci-après désignés :
+Baham, né le 1er août 1952 Kossi, né le 13 octobre 1952
+682 JOURNAL OFFICIEL DE LA REPUBLIQUE TOGOLAISE 1e Novembre 1965
+Hubert, né le 17 décembre 1954 Elisabeth, née le 19 novembre 1957 Essotina, née le 10 juillet 1960 Elias, né le 3 janvier 1963 Narcisse, né le 29 octobre 1963 Hubert Koffi, né le 26 juillet 1964 Fidélia, née le 24 avril 1965.
+N° 621-VP-MFE-MF-CR du 27-9-65 — Une pension militaire proportionnelle (pourcentage 38%/o) au montant annuel de soixante dix neuf mille cent quarante huit (79.148) francs est attribuée sur les fonds de la caisse de retraites du Togo à M. Yoma Koya, gendarme mobile de 2ᵉ classe 8ᵉ échelon n° 1949 du corps du personnel de la Gendarmerie Mobile (indice 510) admis à la retraite.
+La date de l'entrée en jouissance de cette pension est fixée au 1er mars 1965.
+M. Yoma Koya pourra prétendre, pour compter du 1er mars 1965, sur justification de ses droits, au bénéfice des allocations familiales au titre de ses enfants (du 1er au 8ᵉ rang) ci-après désignés :
+- Komlan, né le 4 juin 1952 - Djidei, née le 15 mai 1954 - Dongah, née le 22 mars 1956 - Méba, née le 28 mars 1956 - Adjoua, née le 14 octobre 1957 - Akoua, née le 25 septembre 1959 - François, né le 4 octobre 1959 - Rosalie, née le 3 septembre 1962 - Bideza, née le 17 décembre 1962.
