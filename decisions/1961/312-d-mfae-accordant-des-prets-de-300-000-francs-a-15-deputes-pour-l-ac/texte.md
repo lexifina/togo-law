@@ -1,0 +1,7 @@
+# Texte
+N° 312-D-MFAE. du :
+16 septembre 1961. — Il est accordé aux députés ci-dessous désignés, en vue de leur permettre d'acheter chacun un véhicule pour leurs besoins personnels, des prêts ci-après :
+M.M. Afola Philippe, député à l'Assemblée Nationale 300.000 Frs Amouzou Blaise, député à l'Assemblée Nationale 300.000 Frs Amegadji A. André, député à l'Assemblée Nationale 300.000 Frs Koudohah F. anek Christophe, député à l'Assemblée Nationale 300.000 Frs Kolor Clément, député à l'Assemblée Nationale 300.000 Frs Moumouni Mamah, député à l'Assemblée Nationale 300.000 Frs Nipani Gustave, député à l'Assemblée Nationale 300.000 Frs Netchenawoe Eric, député à l'Assemblée Nationale 300.000 Frs Akohin Antoine, député à l'Assemblée Nationale 300.000 Frs Ogouma Pierre, député à l'Assemblée Nationale 300.000 Frs Bidé Emmanuel, député à l'Assemblée Nationale 300.000 Frs Bodé Issifou, député à l'Assemblée Nationale 300.000 Frs Koudouovoh Michel, député à l'Assemblée Nationale 300.000 Frs Looky Zakary, député à l'Assemblée Nationale 300.000 Frs Moustapha Jules, député à l'Assemblée Nationale 300.000 Frs Philippe Nassar, député à l'Assemblée Nationale 300.000 Frs
+La dépense est imputable au budget général du Togo, exercée 1961, chapitre 30, article 7.
+Le remboursement de ces prêts sera effectué par mensualités de 12.500 francs pour compter du premier jour du mois qui suit la date à laquelle les prêts sont consentis.
+Le chef du service des finances et le trésorier-payeur sont chargés, chacun en ce qui le concerne, de l'exécution de la présente décision.
