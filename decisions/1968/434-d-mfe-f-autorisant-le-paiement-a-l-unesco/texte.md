@@ -1,0 +1,5 @@
+# Texte
+N° 434-D-MFE-F du 6-8-68 — Est autorisé le paiement en faveur de l'Organisation des Nations Unies pour l'Education, la Science et la Culture (UNESCO), à son compte n° 2 à la société générale, agence AG 45, avenue Kléber-Paris 16è, de la somme totale de deux cent quatre vingt mille quatre vingt treize (280.093) francs, cla représentant le coût des travaux effectués dans le bureau de la Délégation Permanente du Togo auprès de l'UNESCO et les frais de loyer de ce bureau pour l'année 1967.
+La dépense est imputable au budget général, exercice 1967, chapitre 36, article 6.
+N° 435-D-MFE-F du 6-8-68 — Une subvention d'équilibre de dix-neuf millions trois cent quatre vingt douze mille quatre cent quatre vingt et un (19.392.481) francs est accordée à l'Etablissement National des Editions du Togo (EDITOGO), compte dépôt n° 89 Trésor, pour l'exercice budgétaire 1967.
+La dépense qui est imputable au budget général, exercice 1968, chapitre 39, article 2, sera régularisée lors du prochain collectif 1968.
