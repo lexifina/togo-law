@@ -1,0 +1,3 @@
+# Texte
+N° 25/MTP/TP/AAU du 21-8-69. — Est approuvé tel qu'il est annexé au présent arrêté, le plan de lotissement de terrains situés à Lomé (Dogbéavoun — cercle de Lomé), présenté par les collectivités Boko Taisé et Wogboil Aguto, les héritiers Otto Agboil et Robert C. Gomez, les sieurs Michel Mebounou et Léonard Balagbo Lawson sous réserve que les collectivités et personnes sus-indiquées justifient en tant que de besoin de leurs droits de propriété sur ces terrains.
+Le chef du service des domaines, le chef du service topographique et le maire de la commune de Lomé sont chargés, chacun en ce qui le concerne, de l'application du présent arrêté.
