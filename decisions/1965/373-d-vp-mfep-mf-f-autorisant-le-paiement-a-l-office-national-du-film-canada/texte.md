@@ -1,0 +1,4 @@
+# Texte
+No 373-D-VP-MFEP-MF-F du 10-6-65 — Est autorisé le paiement par virement télégraphique à l'ordre du receveur général du Canada à la Banque Royale du Canada, 800 boul. Décarie, Montréal, pour le compte courant de l'Office National du Film, de la somme de cent trente et un, cinquante (131,50 dol. ca.) (cours casations, soit vingt neuf mille neuf cent quatre vingt deux (29.982) francs cfa, à titre de frais de transport et d'assurance du matériel audio-visuel offert par les autorités canadiennes à la République togolaise.
+Une somme totale de trente trois mille huit cent cinquante et un (33.851) francs représentant le montant de la dépense principale plus les frais de transfert, sera mandatée au nom du directeur de la BAO Lomé, chargé des opérations du virement des devises sur Montréal.
+La dépense est imputable au budget général de la République togolaise, exercice 1964, chapitre 27, article 10.
