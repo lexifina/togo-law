@@ -1,0 +1,2 @@
+# Texte
+No 233-54/SG. du : 11 mars 1954. — L'article 56 de l'arrêté n° 577 du 20 novembre 1932, déterminant le mode de constitution, de fonctionnement, le régime administratif et financier des Communes-Mixtes du Togo est modifié comme suit : 4° Les dépenses des services dont la Commune a la charge : police municipale, service des eaux, de la voirie communale, des halles, marchés et abattoirs publics, des cimetières et de l'inhumation des indigents, de l'enseignement primaire, de l'hospitalisation des indigents, d'hygiène de l'éclairage urbain... etc.
