@@ -1,0 +1,4 @@
+# Texte
+N° 767-D/MFE/F du 31 décembre 1966. — Est autorisé, le paiement par virement au compte de la société « Philips Télécommunicatie Industrie », tenu chez la Rotterdamse Bank N.V. à Amsterdam (Pays-Bas), de la somme de deux mille huit cent soixante-deux florins néerlandais douze centimes (F.L.N. 2.862,12) soit cent quatre-vingt-quinze mille neuf cent douze (195.912) francs cfa représentant les 10 % de la valeur de matériel importé à Lomé et destiné aux travaux de modernisation du réseau togolais de télécommunications.
+Une somme totale de cent quatre-vingt-dix-huit mille quatre cent douze (198.412) francs cfa représentant le montant du principal et les frais de transfert des devises sera mandatée au nom du directeur de la BIAO, chargé des opérations dudit virement.
+La dépense est imputable au budget général du Togo, chapitre 1er, article 9, exercice 1966.
