@@ -1,0 +1,3 @@
+# Texte
+No 618-D-VP-MFE-MF-F du 16-9-65. — Est autorisé le paiement à l'ordre de l'agence pour la sécurité de la navigation aérienne en Afrique et à Madagascar dite « ASECNA » à son compte UTB no 9.270.142 Lomé, de la somme de cent cinquante neuf mille cinq cent cinq (159.505. —) francs français soit sept millions neuf cent soixante quinze mille deux cent cinquante (7.975.250. —) francs cfa à titre de participation du Togo au budget de cet organisme pour le troisième trimestre 1965.
+La dépense est imputable au budget général de la République togolaise, exercice 1965, chapitre 37, article 4, paragraphe 2.
