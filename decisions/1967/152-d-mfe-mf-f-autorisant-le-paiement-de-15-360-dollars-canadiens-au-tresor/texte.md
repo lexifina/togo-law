@@ -1,0 +1,4 @@
+# Texte
+N° 152-D-MFE-MF-F du 20-2-67 — Est autorisé le paiement de la somme de quinze mille trois cent soixante (15.360) dollars canadiens, soit trois millions cinq cent quinze mille neuf cent quatre (3.515.904) francs cfa au nom du trésorier-payeur du Togo, représentant le versement de la 2e tranche de la participation du Togo à l'exposition universelle de Montréal prévue du 27 avril au 27 octobre 1967, somme virée à la Banque de Montréal, 630 Ouest, Boul Dorchester à Montréal (Canada), pour le compte de la compagnie canadienne d'exposition universelle (CCEU).
+Cette somme sera mandatée par les soins du service des finances, au nom du trésorier-payeur pour régulariser le paiement effectué par anticipation en faveur de la dite compagnie.
+La dépense est imputable au budget général du Togo, exercice 1966, chapitre 39, article 5.
