@@ -1,0 +1,8 @@
+# Texte
+No 218-D/PR/MDN du 9-12-63. — A compter du 1er décembre 1963, date d'entrée en fonction du chef de Bataillon Bodjolle comme chef d'État-Major des F.A.T., le capitaine Larzul continue à assurer ses fonctions à l'État-Major des F.A.T. définies ci-après :
+- Chef de section État-Major du secrétariat - Chef des 3e et 4e Bureaux - Conseiller Technique des 1er et 2e Bureaux :
+A cet effet :
+- Il règle toutes les correspondances destinées au Ministère de la Défense Nationale suivant les directives du Chef d'État-Major : - Il élaboré les notes et ordres du Chef d'État-Major, destinés au corps des F.A.T. : - Il rédige les projets de lettres et notes au nom du Ministre de la Défense Nationale, suivant les directives du Chef d'État-Major, lettres et notes destinées aux Ambassades françaises ou étrangères et aux Ministères : - Il gère le Budget État-Major suivant les ordres du Chef d'État-Major : - Il coordonne l'action des différents bureaux et s'assure de la bonne exécution des ordres donnés par le Chef d'État-Major.
+Le capitaine Pallavidino devient conseiller technique attaché à la personne du Chef de Bataillon Bodjolle, Chef d'État-Major et commandant le 1er Bataillon d'Infanterie Togolaise.
+- Il continue à assurer les fonctions de conseiller technique au 1er Bataillon d'Infanterie Togolaise.
+- Il est chargé en outre des liaisons et contacts avec les Ambassades françaises et étrangères suivant les directives du Chef d'État-Major. - Il est chargé d'assurer la liaison directe entre l'État-Major des F.A.T., le Gouvernement togolais, les différents Ministères et l'Assemblée Nationale.
