@@ -1,0 +1,6 @@
+# Préambule
+ARRETE No 2127 s. e. portant application en Afrique occidentale française de la loi du 20 août 1940 et de l'arrêté interministériel du 5 septembre 1940, relatifs aux prêts sur les stocks de produits entreposés dans les colonies et normalement destinés à l'approvisionnement de la métropole.
+LE GOUVERNEUR GÉNÉRAL, HAUT-COMMISSAIRE DE L'AFRIQUE FRANÇAISE, COMMANDEUR DE LA LÉGION D'HONNEUR,
+Vu le décret du 18 octobre 1904, portant réorganisation du Gouvernement général de l'Afrique occidentale française, modifié par les décrets des 4 décembre 1920 et 30 mars 1925; Vu le décret du 25 juin 1940, portant création du Haut-Commissariat de l'Afrique française; Vu la loi du 20 août 1940 qui accorde la garantie des colonies et de l'Etat français aux prêts sur les stocks de produits entreposés dans les colonies, et destinés à l'approvisionnement de la métropole, promulguée par arrêté du 1er septembre 1940; Vu l'arrêté interministériel du 5 septembre 1940, pris pour l'application aux colonies de la loi du 20 août 1940, promulgué par arrêté du 1er septembre 1940; Vu le télégramme ministériel no 542 e. du 25 septembre 1940;
+JOURNAL OFFICIEL DU TERRITOIRE DU TOGO PLACE SOUS LE MANDAT DE LA FRANCE 1er novembre 1940
+ARRETE :
