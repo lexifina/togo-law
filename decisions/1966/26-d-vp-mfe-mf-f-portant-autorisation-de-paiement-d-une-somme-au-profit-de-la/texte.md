@@ -1,0 +1,3 @@
+# Texte
+No 26-D-VP-MFÉ-MF-F du 19-1-66. — Est autorisé le versement au compte courant postal Nancy n° 1.698-41 pour la caisse de tournée de 2e année de l'École Nationale des Eaux et Forêts, 14, rue Girardec — Nancy, de la somme de trois mille huit cent quatre vingt cinq (3.885) francs français, soit 194.250 francs cfa, représentant les frais de scolarité de MM. Dagadou Victor et Gnrofoun Bruno élèves ingénieurs civils de 2e année à l'École Nationale des Eaux et Forêts — année scolaire 1965-66.
+La dépense est imputable au budget général de la République togolaise, chapitre 40, article 6, exercice 1965.
