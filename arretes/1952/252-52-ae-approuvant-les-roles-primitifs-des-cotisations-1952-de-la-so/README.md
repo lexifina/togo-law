@@ -1,0 +1,11 @@
+# Arrêté approuvant les rôles primitifs des cotisations 1952 de la Société Indigène de Prévoyance de Kloutu
+
+JOURNAL OFFICIEL 33E ANNEE N° 746 du 1952-04-01, page 343.
+
+Journal officiel de la République togolaise: https://new.jo.gouv.tg/texte/arrete-approuvant-les-roles-primitifs-des-cotisations-1952-de-la-societe-indigene-de-prevoyance-de-kloutu
+
+En vigueur / in force: 1952-04-01 (publication in the Journal officiel (default for regulatory acts)).
+
+| Fichier | Disposition |
+| --- | --- |
+| [texte](texte.md) | Texte |
