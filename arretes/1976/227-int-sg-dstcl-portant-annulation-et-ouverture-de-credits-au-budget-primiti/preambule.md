@@ -1,0 +1,4 @@
+# Préambule
+| Arrêté n° 227-INT-SG-DSTCL du 16/11/76 — Est approuvée l'annulation de crédits aux chapitre et article ci-après du budget primitif de la commune de Sokodé, exercice 1976 : | | --- | | Chapitre IV — Service des travaux municipaux personnel) Article 2 — Salaire du personnel non titulaire …………………………………………………… 600.000 Est approuvée l'ouverture de crédits aux chapitre et article ci-après du budget primitif de la commune de Sokodé, exercice 1976 : Chapitre V — Dépenses ordinaires de matériel et travaux d'entretien (matériel) Article 1 — Voirie municipale, entretien des rues, trottoirs, marchés, squares, jardins, places publiques, enlèvement des ordures ménagères et vidange …………………… 600.000
+| Arrêté n° 228-INT-SG-DSTCL du 16/11/76 — Sont approuvées les annulations de crédits aux chapitres et articles ci-après du budget primitif de la commune de Sokodé, exercice 1976 : | | --- | | |
+Chapitre IV — Service des travaux municipaux (personnel)
