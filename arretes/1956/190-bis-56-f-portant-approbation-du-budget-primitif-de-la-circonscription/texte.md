@@ -1,0 +1,2 @@
+# Texte
+No 190 bis-56/F. du : 1er mars 1956. — Le budget primitif de la Circonscription administrative de Klouto, pour l'exercice 1956, est arrêté en recettes et en dépenses à la somme de Dix Neuf Millions Cinq Cent Cinquante Neuf Mille Cinq Cents Francs (19.559.500). Les arrêtés n°s 95-56/F. et 155-56/F. des 3 et 23 février 1956, portant autorisations spéciales de dépenses pour les mois de janvier et de février 1956 sont abrogés.
