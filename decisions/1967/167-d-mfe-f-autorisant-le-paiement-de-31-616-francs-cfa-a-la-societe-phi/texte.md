@@ -1,0 +1,4 @@
+# Texte
+N° 167-D-MFE-F du 1-3-67 — Est autorisé le paiement par virement au compte de la société « PHILIPS Telecommunicatie Industrie », tenu chez la Rotterdamsche Bank N.V. à Amsterdam (Pays-Bas), de la somme de quatre cent soixante florins neerlandais vingt centimes (FL.N. 460,20) soit trente et un mille six cent seize (31.616) francs cfa représentant les 100% de la valeur de matériel importé à Lomé et destiné aux travaux de modernisation du réseau togolais de télécommunication.
+Une somme totale de trente deux mille cent un (32.101) francs cfa, représentant le montant du principal et des frais de transfert des devises, sera mandatée au nom du directeur de la BIAO, chargé des opérations dudit virement.
+La dépense est imputable au budget général du Togo, chapitre 1er, article 9, exercice 1966.
