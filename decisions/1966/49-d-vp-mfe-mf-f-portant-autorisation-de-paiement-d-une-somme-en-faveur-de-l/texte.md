@@ -1,0 +1,3 @@
+# Texte
+No 49-D-VP-MFE-MF-F du 26-1-66. — Est autorisé le paiement par virement en faveur de l'Union Électrique d'Outre-Mer (UNELCO) à son compte no 10.730 BIAO — Lomé, de la somme de quarante neuf millions quatre cent quatre vingt et un mille deux cent quatre vingt six (49.481.286) francs cfa à l'échéance du 31 décembre 1965, représentant le montant des frais de rachat, par la République togolaise, des installations de production et de distribution de l'énergie électrique à Lomé.
+La dépense, payable par anticipation et imputable au titre II, chapitre 15, rubrique e), du budget d'investissement, sera régularisée au prochain collectif.
