@@ -1,0 +1,4 @@
+# Texte
+No 7.INT-APA du 20-1-69 — Le séjour sur toute l'étendue du territoire de la République togolaise est interdit, pour une durée de cinq ans, à compter de la date de sa libération, au nommé Kpana Issifou Gourma, détenu à la prison civile d'Atakpamé, né vers 1929 à Namou Fada-N'Gourma (Haute-Volta), fils de Kpana Mouambo et de Talata Badani, cultivateur, sans domicile, condamné pour vagabondage à un an de prison et cinq ans d'interdiction de séjour par arrêt en date du 24 août 1968 de la cour d'appel du Togo (F.D. 11.113/33.222).
+Les infractions au présent arrêté seront sanctionnées conformément aux dispositions de l'article 45 du code pénal.
+Les chefs de circonscription et le directeur de la sûreté nationale sont chargés, chacun en ce qui le concerne, de l'exécution du présent arrêté.
