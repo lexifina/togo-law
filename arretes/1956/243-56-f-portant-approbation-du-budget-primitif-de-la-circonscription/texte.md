@@ -1,0 +1,2 @@
+# Texte
+No 243-56/F. du : 15 mars 1956. — Le budget primitif de la Circonscription administrative de Niamtougou, pour l'exercice 1956, est arrêté en recettes et en dépenses à la somme de Cinq Millions Deux Cent Quatre Vingt Quatorze Mille Francs (5.294.000). Les arrêtés n°s 162-56/F. et 166-56/F. du 23 février 1956, portant autorisations spéciales de dépenses pour les mois de janvier et de février 1956 sont abrogés.
