@@ -1,0 +1,3 @@
+# Texte
+N° 416-D-VP-MFEP-MF-F du 15-7-64 — Est autorisé le versement au compte courant postal n° 9042-16 Paris, ouvert au nom de l'agent comptable du bureau d'études des postes et télécommunications d'outre-mer, d'une somme de 3.280 f.f. soit 164.000 francs cfa représentant les frais de scolarité pour la période du 1er septembre au 31 décembre 1963, des agents des P.T.T. en stage de perfectionnement professionnel au centre d'enseignement supérieur des postes et télécommunications de Toulouse.
+La dépense est imputable au budget général du Togo, exercice 1964, chapitre 33, article 13 (dépenses d'exercice clos.).
