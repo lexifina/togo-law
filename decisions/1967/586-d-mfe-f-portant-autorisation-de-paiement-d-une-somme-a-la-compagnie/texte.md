@@ -1,0 +1,3 @@
+# Texte
+N° 586-D/MFE/F du 26-10-67. — Est autorisé le mandatement au profit de la compagnie énergie électrique du Togo (CEET) à son compte n° 60.124-UTB — Lomé, de la somme de un million quatre cent seize mille sept cent cinquante (1.416.750) francs CFA au titre du remboursement des taxes perçues sur le gas oil consommé à la centrale d'énergie électrique du Togo pendant le a) — Remboursement des taxes instituées par la loi n° 64-29 du 21-12-64 : 188.900 x 4,5 francs ……………… 850.050 b) — Remboursement des taxes s/fonds routier instituées par la loi n° 60-39 du 30-12-60 : 188.900 x 3 francs … 566.700 1.416.750
+La dépense est imputable au budget général du Togo, exercice 1967, chapitre 36, article 3.
