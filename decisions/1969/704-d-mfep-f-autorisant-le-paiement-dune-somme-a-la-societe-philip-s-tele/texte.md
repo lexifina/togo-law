@@ -1,0 +1,4 @@
+# Texte
+N° 704-D-MFEP-F du 30-9-69 — Est autorisé le paiement par virement en faveur de la société Philip's Telecommunicatie Industrie, à son compte tenu chez la Rotterdamsche Bank N.V. à Amsterdam (Pays-Bas), de la somme de deux cent dix-neuf mille cent cinquante et un florins holandais vingt-six cents (FH. 219.151,26) soit quatorze millions neuf cent quatre-vingt un mille cent quatre-vingts (14.981.180) francs cfa, au titre de la traite échue au 27 mars 1969, selon contrat câbles téléphoniques de modernisation du réseau togolais de télécommunication.
+Cette somme sera mandatée au nom du trésorier-payeur en couverture du règlement effectué par la Banque Centrale des Etats de l'Afrique de l'Ouest (BCEAO) à Lomé.
+La dépense est imputable au budget général, chapitre 1, article 9, exercice 1969.
