@@ -1,0 +1,4 @@
+# Texte
+No 389-D-VP-MFE-F du 22-6-66 — Est autorisé le paiement par virement au compte de la Philips Télécommunicatie Industrie, tenu chez la Rotterdamsche Bank NV. à Amsterdam (Pays-Bas), de la somme de cent seize mille quatre cent quatre vingt (116.480) florins néerlandais, soit sept millions neuf cent vingt mille six cent quarante (7.920.640) francs cfa, à titre de l'échéance au 9 mai 1966 selon contrat autocommutateur de modernisation du réseau togolais de télécommunications.
+Une somme totale de huit millions cinq mille six cent soixante et un (8.005.661) francs cfa, représentant le montant du principal et les frais de transport sera mandatée au nom du directeur de la BIAO à Lomé, chargé des opérations dudit virement.
+La dépense est imputable au budget général, chapitre premier, article 9, exercice 1966.
