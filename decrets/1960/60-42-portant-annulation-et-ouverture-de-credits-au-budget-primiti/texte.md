@@ -1,0 +1,3 @@
+# Texte
+No 60-42 du : 24 mars 1960. — Est approuvée l'annulation de crédits aux chapitre, article et paragraphe ci-après du budget primitif de la circonscription de Sokodé, exercice 1959 : Chap. IV. — Service des travaux régionaux (personnel) Art. I. — Dépenses de personnel Parag. III. — Personnel journalier . . 29.000 Est approuvée l'ouverture de crédits aux chapitre, article et paragraphe ci-après du budget primitif de la circonscription de Sokodé, exercice 1959 : Chap. II. — Service d'administration régionale (personnel) Art. II. — Conseil de circonscription Parag. I. — Indemnités de session . . 29.000
+PREMIER MINISTÈRE
