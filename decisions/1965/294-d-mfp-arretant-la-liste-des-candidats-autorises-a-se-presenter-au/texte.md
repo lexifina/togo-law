@@ -1,0 +1,4 @@
+# Texte
+N° 294-D-MFP du 3-6-65 — Sont autorisés à se présenter au concours d'admission dans le cadre des officiers de police prévu pour le 14 juin 1965, les officiers de police adjoints dont les noms suivent :
+| Afantodji Michel | Dossou Boko Florentin | | --- | --- | | Aholou Hermann | Ganyi Akué Simon | | Amuzu Gabriel | Hilla Ayi Alfred | | Assogbavi Davéou Honorat | Koudama Koffi Lucas | | Ataklo Arnold | Lawson Boévi Théophile | | Awoudji T. Alexis | Nyaku Jean | | Awoume K. Sylvanus | Porto-Rico Mathurin | | Ayao Edouard | Soglo Houegan Paul | | Bawa Esso Charles | Tchacorom Mani Honoré | | Blucktor Emmanuel | Tchedre Soulé Théophile | | Coulibaly Bony Randolph | Pana Bayessem Georges. | | Dansou F. Justin | |
+L'horaire du déroulement du concours, ainsi que les locaux choisis, seront communiqués ultérieurement par voie d'affichage, de la presse et de la radio.
