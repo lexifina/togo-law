@@ -1,0 +1,3 @@
+# Texte
+No 66-153 du 1-10-66 — Le compte administratif de la commune de Palimé, exercice 1965, est approuvé et arrêté comme suit : En recettes à la somme de neuf millions quatre cent mille quatre cent quatre vingt quatre frs (9.400.484 francs). En dépenses à la somme de sept millions six cent quatre vingt dix neuf mille neuf cent soixante quatre frs (7.699.964 frs), laissant apparaître un excédent de recettes de un million sept cent mille cinq cent vingt francs (1.700.520 francs) qui sera pris en recettes au budget additionnel de l'exercice 1966.
+Sont annulés les crédits inemployés à la clôture de l'exercice 1965 et s'élevant au total à quatre millions sept cent trente huit mille soixante six francs (4.738.066 francs).
