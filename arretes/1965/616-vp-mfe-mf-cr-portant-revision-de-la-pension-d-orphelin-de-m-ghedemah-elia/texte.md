@@ -1,0 +1,7 @@
+# Texte
+No 616-VP-MFE-MF-CR du 27-9-65 — La pension d'orphelin concédée sur les fonds de la caisse locale de retraites du Togo aux ayants-cause de M. Gbedemah Elias, infirmier principal de 2e classe, décédé à Tsévié le 27 septembre 1949 est revisée et fixée au taux de 41% des émoluments de base correspondant à l'indice local ancien 360 pour compter du 1er janvier 1961 et à l'indice nouveau 591 pour compter du 1er janvier 1962.
+Par application des dispositions de l'article 23 paragraphe II de la loi n° 63-18 du 21 novembre 1963, il est attribué sur les fonds de la caisse de retraites du Togo à chacun des orphelins ci-après désignés :
+Léonard, né le 11 avril 1944 Céphas, né le 8 janvier 1948 Mathilde, née le 21 juin 1949 une pension d'orphelins fixée à vingt trois mille quatre vingt douze (23.092) francs par an pour compter du 1er janvier 1964.
+Par application des dispositions de l'article 23 paragraphe III de la loi n° 63-18 du 21 novembre 1963, la pension d'orphelin attribuée aux enfants ci-dessus désignés ne peut pas au total être inférieure au montant des avantages familiaux dont bénéficiait leur père.
+Payables jusqu'à l'âge de 21 ans révolus des enfants; la pension d'orphelin accordée ci-dessus sera versée entre les mains de M. Gbedemah Clément, tuteur des orphelins mineurs du de cujus.
+Les sommes déjà perçues par l'intéressé au titre de la pension concédée sous le régime de la caisse locale de retraites du Togo seront déduites des arrérages des nouvelles pensions fixées par le présent arrêté.
