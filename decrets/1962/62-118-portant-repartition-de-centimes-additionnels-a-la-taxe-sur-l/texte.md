@@ -1,0 +1,2 @@
+# Texte
+| No 62-118 du 5-9-62. — Le produit des centimes additionnels aux taxes sur les transactions perçu pendant l'année 1961, en vertu des dispositions de la délibération no 1/ATT. du 13 avril 1956, soit 57.780.316 Frs sera réparti de la manière suivante: | | | Caisse de Compensation des Prestations Familiales du Togo. 15.000.000 frs. | | | Fonds de soutien à la Caisse de Compensation des Prestations Familiales. 42.780.316 frs. | | | La Caisse de Compensation des Prestations Familiales ayant été créditée de la part lui revenant, il ne sera procédé à aucun versement. | |
