@@ -1,0 +1,4 @@
+# Texte
+N° 475-D-MFE-F du 31-8-67 — Est autorisé le paiement de la somme de deux millions huit cent soixante et un mille six cents (2.861.600) francs cfa au profit du Programme des Nations Unies pour le Développement (PNUD), au titre de la contribution volontaire du Togo au Programme Elargi et au Fonds Spécial, pour les années 1965, 1966 et 1967.
+Cette somme sera mandatée par les soins du service des finances et virée au compte n° 8194 «UNDP contributions Account» à la Banque Nationale de Paris à Lomé.
+La dépense est imputable au budget général du Togo, exercice 1967, chapitre 39, article 3, paragraphe 1b pour une somme de cinq cent soixante mille (560.000) frs cfa — le reliquat, soit une somme de deux millions trois cent un mille six cents (2.301.600) frs est payable en dépassement qui sera régularisé par la direction du budget au premier collectif de l'exercice 1967.
