@@ -1,0 +1,4 @@
+# Texte
+No 62-147 du 15-10-62. — Le compte administratif de la circonscription de Lama-Kara, exercice 1961, est approuvé et arrêté comme suit :
+- En recettes à la somme de : dix huit millions trois cent douze mille sept cent vingt neuf francs (18.312.729 francs) ; - En dépenses à la somme de : onze millions huit cent soixante six mille cent quatre vingt douze francs (11.866.192 francs), laissant apparaître un excédent de recettes de : six millions quatre cent quarante six mille cinq cent trente-sept francs (6.446.537 francs) qui sera inscrit en recettes au budget additionnel de l’exercice 1962.
+Les crédits restants disponibles, faute d’emploi, constatés à la clôture de l’exercice 1961 et s’élevant au total à : neuf millions neuf cent seize mille sept cent trois francs (9.916.703 francs) sont annulés.
