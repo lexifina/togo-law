@@ -1,0 +1,4 @@
+# Texte
+No 368-D-VP-MFE-F du 7-6-66 — Est autorisé le paiement en faveur du directeur général de l'organisation des Nations Unies pour l'éducation, la science et la culture (UNESCO) de la somme de neuf mille cinq cent quatre vingt quinze dollars US soit deux millions trois cent cinquante mille sept cent soixante quinze (2.350.775) francs cfa à virer à son compte Unesco numéro 2 Account Chase Manhattan Bank Rockefeller Center Branch New-York — N.Y. à titre de la contribution du Togo au budget de cet organisme en 1966.
+La somme de deux millions trois cent soixante dix sept mille cinq cent deux (2.377.502) francs cfa, représentant le décompte principal et les frais de virement sera mandatée au nom du directeur de la BIAO-Lomé, chargé du virement.
+La dépense est imputable au budget général du Togo, chapitre 37, article 3, exercice 1966.
