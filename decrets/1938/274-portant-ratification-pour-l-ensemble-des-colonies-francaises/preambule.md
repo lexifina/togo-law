@@ -1,0 +1,5 @@
+# Préambule
+ARRETE No 274 promulguant au Togo le décret du 26 mars 1938, portant ratification pour l'ensemble des colonies françaises, à l'effet d'y être mis en application, de la convention internationale des télécommunications et des règlements y annexés arrêtés à Madrid les 9 et 10 décembre 1932.
+LE GOUVERNEUR DES COLONIES, OFFICIER DE LA LÉGION D'HONNEUR, COMMISSAIRE DE LA RÉPUBLIQUE,
+Vu le décret du 23 mars 1921 déterminant les attributions et les pouvoirs du Commissaire de la République au Togo; Vu le décret du 19 septembre 1936 portant réduction des dépenses administratives du Togo, modifié par celui du 20 juillet 1937; Vu le décret du 16 avril 1924 fixant le mode de promulgation et de publication des textes réglementaires au Togo et au Cameroun; Vu le décret du 26 mars 1938 portant ratification pour l'ensemble des colonies françaises, à l'effet d'y être mis en application, de la convention internationale des télécommunications et des règlements y annexés, arrêtés à Madrid les 9 et 10 décembre 1932;
+ARRETE :
