@@ -1,0 +1,3 @@
+# Texte
+No 73-D-PR-MDN du 13-5-64 — Les gendarmes : Koura Norbert, Témanou Emmanuel, Adom Djafalo et Kpetemey Thomas de la gendarmerie territoriale togolaise, qui sont admis au stage d'élèves sous-officiers de la gendarmerie d'outre-mer s'ouvrant à Fréjus (Var) France, du 1er mai au 30 décembre 1964, quitteront Lomé par voie aérienne le jeudi 7 mai 1964, à destination de Marseille.
+Pendant la durée du stage, la solde sera versée aux intéressés par compte courant postal qu'ils devront faire ouvrir dès leur arrivée à Fréjus et communiquer l'intitulé au chef du service des finances à Lomé, dans les meilleurs délais.
