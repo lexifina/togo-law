@@ -1,0 +1,4 @@
+# Texte
+N° 702-D-MFE-F du 28-12-67 — Est autorisé le paiement par virement en faveur de la société Philip's Telecommunicatie Industrie, à son compte tenu chez la Rotterdamse Bank N.V. à Amsterdam (Pays-Bas), de la somme de quarante cinq mille six cent soixante deux (45.662) Florins hollandais soit trois millions cent quatorze mille cent quarante huit (3.114.148) francs cfa, au titre de la traite échue au 9 novembre 1967, selon lettre de garantie n° 519-MFE du 15 juin 1967 relative à l'interconnexion du réseau téléphonique togolais.
+Une somme totale de trois millions cent quarante sept mille deux cent quatre vingt trois (3.147.283) frs cta, représentant le montant du principal et des frais de transfert, sera mandatée au nom du directeur de la BIAO à Lomé, chargé des opérations dudit virement.
+La dépense est imputable au budget général, chapitre 1, article 9, exercice 1967.
