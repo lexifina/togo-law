@@ -1,0 +1,15 @@
+# Texte
+N° 14-VP-MFE-MF-CR du 7-1-66 — La pension d'orphelin accordée sur les fonds de la caisse locale de retraites du Togo aux ayants-cause de M. Edoh Amouzou Ignace, infirmier en chef de 2e classe, décédé le 5 mars 1950 est révisée et fixée au taux de 50% des émoluments de base correspondant à l'indice local ancien 440 pour compter du 1er janvier 1961 et à l'indice nouveau 735 pour compter du 1er janvier 1962.
+Par application des dispositions de l'article 23, paragraphe II de la loi n° 63-18 du 21 novembre 1963, il est attribué sur les fonds de la caisse de retraites du Togo à chacun des orphelins ci-après désignés :
+Jean, née le 13 février 1943 Daniel, née le 24 septembre 1943 une pension d'orphelin fixée à quarante-cinq mille vingt huit (45.028) francs pour compter du 1er janvier 1964.
+Payables jusqu'à l'âge de 21 ans révolus des enfants, les pensions d'orphelin accordées ci-dessus seront versées entre les mains de M. Edoh Pierre, administrateur des biens et chargé de la tutelle des orphelins mineurs du de cujus.
+Les sommes déjà perçues par les intéressés au titre de la pension concédée sous le régime de la caisse locale de retraites du Togo seront déduites des arrérages de la nouvelle pension fixée par le présent arrêté.
+N° 15-VP-MFE-MF-CR du 7-1-66 — Il est attribué sur les fonds de la caisse de retraites du Togo à Mme. veuve Congo Adjoa (née Naroukou) épouse de M. Congo Ouassim, gendarme de 2e classe 10e échelon n° 1794 (indice 600) pourcentage 41 o/o, décédé le 27 juillet 1964 à Kande, une pension de veuve au taux annuel de cinquante mille deux cent trente-six (50.236) francs pour compter du 1er août 1964.
+Cette pension est augmentée d'une rente viagère d'invalidité fixée à quarante mille huit cent quarante (40.840) francs pour compter du 1er août 1964.
+Il est également alloué sur les fonds de la caisse de retraites du Togo, une pension temporaire d'orphelin fixée à dix mille quarante-huit (10.048) francs l'an pour compter du 1er août 1964 à chacun des orphelins désignés ci-après :
+Haba, née le 14 août 1948 Yao, née le 23 juillet 1953 Germaine, née le 15 janvier 1956 Angèle, née le 22 août 1962 Koringnon, née le 11 mai 1963.
+La pension temporaire d'orphelin accordée ci-dessus est augmentée d'une rente viagère d'invalidité fixée à huit mille cent soixante-huit (8.168) francs l'an pour compter du 1er août 1964.
+Au cas où le total des émoluments servis à la veuve et aux orphelins excéderaient le montant de la pension et la rente viagère d'invalidité qui auraient été attribuées à M. Congo Ouassim, il sera procédé à la réduction temporaire des pensions d'orphelin.
+En vertu de l'article 23, paragraphe 3 de la loi n° 63-18 du 21 novembre 1963, les pensions attribuées aux orphelins ne peuvent pas au total être inférieures au montant des avantages familiaux dont bénéficiait leur père.
+78 JOURNAL OFFICIEL DE LA REPUBLIQUE TOGOLAISE 1er Février 1966
+Payables jusqu'à l'âge de 21 ans révolus des enfants, les émoluments attribués aux orphelins sus-dénommés seront versés entre les mains de M. Ahoro Benoit, chargé de leur tutelle.
