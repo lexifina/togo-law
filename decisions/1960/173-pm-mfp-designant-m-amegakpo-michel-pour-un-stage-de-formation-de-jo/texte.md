@@ -1,0 +1,7 @@
+# Texte
+N° 173/PM/MFP du : 16 septembre 1960. — M. Amégakpo Michel, instituteur ordinaire de 6ᵉ classe, (indice métro 218) en service au Ministère de l'intérieur, de l'information et de la presse, est désigné pour suivre un stage de formation de journalisme à Paris.
+La durée du stage est fixée à un an au maximum. Une réquisition de passage par voie aérienne, en classe touriste D (groupe IV), de Lomé à Paris, est accordée à M. Amégakpo sur l'avion de la Cie « Air-France » quittant Lomé le 22 septembre 1960.
+Pendant la durée du stage, M. Amégakpo continuera à bénéficier de la solde de présence et des accessoires de solde afférents à son indice de solde qui seront virés à son compte bancaire à Lomé.
+M. Amégakpo recevra avant son départ de Lomé, une avance de solde remboursable égale à trois mois de rémunération. Cette avance sera précompte sur son traitement à partir du premier mois qui suit son retour au Togo.
+Il recevra en outre : a) une indemnité de première mise d'équipement de 50.000 CFA. qui lui sera mandatée, moitié à l'aller, moitié au retour, b) une indemnité mensuelle de logement de 100 nouveaux francs, durant le stage.
+Les dépenses résultant de ce stage seront supportées par le budget général, chapitre 8 article 10, en ce qui concerne le traitement et l'avance de solde, par le chapitre 36 article 5, en ce qui concerne l'indemnité de première mise d'équipement et l'indemnité de logement, et par le chapitre 28 article 1, en ce qui concerne les frais de transport.
