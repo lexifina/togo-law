@@ -1,0 +1,3 @@
+# Préambule
+| LOI N° 2017-009 DU 07/07/2017 AUTORISANT LA RATIFICATION DE l'ACCORD PORTANT CREATION DE L'INSTITUTION DE LA MUTUELLE PANAFRICAINE DE GESTION DES RISQUES, SIGNE A PRETORIA, LE 23 NOVEMBRE 2012
+L'Assemblée nationale a délibéré et adopté ; Le Président de la République promulgue la loi dont la teneur suit :
