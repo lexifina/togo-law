@@ -2,7 +2,7 @@
 
 ## Source
 
-Every act comes from the Journal officiel de la RÃ©publique togolaise platform, <https://new.jo.gouv.tg>, through the
+Every act comes from the Journal officiel de la République togolaise platform, <https://new.jo.gouv.tg>, through the
 public JSON API its own pages call, `https://odoo.jo.gouv.tg/api/journal-officiel/`:
 
 - `journals?limit=20&offset=0&date_from=<day>&date_to=<day>`: the issues published in a window, each with its text
@@ -30,7 +30,7 @@ Commits are appended to `main` by `git fast-import`, fast-forward only, one per 
 ## Not included
 
 - individual measures (appointments, careers, honours, individual licences and approvals);
-- court decisions printed in the Journal officiel (Cour constitutionnelle, Cour suprÃªme): case law, kept for a
+- court decisions printed in the Journal officiel (Cour constitutionnelle, Cour suprême): case law, kept for a
   separate repository;
 - acts whose entry into force is deferred (a delay, a later act) or whose dates contradict each other;
 - acts whose heading the issue text does not show, and issues the platform gives no text for.
