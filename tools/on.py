@@ -11,11 +11,32 @@ the source of truth: git cannot store dates before 1970, and reading the trailer
 in force on a day is the last commit on or before it that touches the act. Laws published but not yet in force live on
 the future branch, which is read for days after the newest commit on main. Merge commits are ignored. Standard library
 only.
+
+On 2026-12-17 three decisions moved from the root (constitution-1938/, constitution-1939/, constitution-1944/) into
+decisions/<year>/ (MOVED below). Their old names are still accepted, and commits before the move are read at the old
+folders.
 """
 import datetime as dt
 import re
 import subprocess
 import sys
+
+# {folder now: folder in commits before the move of 2026-12-17}
+MOVED = {
+    'decisions/1938/527-portant-constitution-au-territoire-du-togo-d-un-comite-d-etu': 'constitution-1938',
+    'decisions/1939/567-portant-constitution-dans-le-territoire-du-togo-d-un-comite': 'constitution-1939',
+    'decisions/1944/n-215-apa-du-25-05-1944-portant-constitution-d-un-comite-de-l-uvre-des-prisonniers-d':
+        'constitution-1944',
+}
+NOW = {old: new for new, old in MOVED.items()}
+
+
+def _old(path: str) -> str | None:
+    """The path before the move, for a path at or under a moved folder; else None."""
+    for new, old in MOVED.items():
+        if path == new or path.startswith(new + '/'):
+            return old + path[len(new):]
+    return None
 
 
 def git(*args: str) -> str:
@@ -39,7 +60,8 @@ def branches() -> tuple[str, str | None]:
 
 def history(branch: str, path: str, repo=None) -> list[tuple[str, str, str]]:
     """(commit, in-force day, author) for every commit touching path, newest first."""
-    args = ('log', '--no-merges', '--format=%H%x09%(trailers:key=In-force,valueonly,separator=)%x09%an', branch, '--', path)
+    args = ('log', '--no-merges', '--format=%H%x09%(trailers:key=In-force,valueonly,separator=)%x09%an', branch, '--', path,
+            *([_old(path)] if _old(path) else []))
     out = git(*args) if repo is None else _g(repo, *args)
     rows = []
     for line in out.splitlines():
@@ -76,6 +98,9 @@ def _ls(repo, commit: str, path: str) -> dict[str, str]:
         meta, _, p = rec.partition('\t')
         if p and meta.split()[1] == 'blob':
             out[p] = meta.split()[2]
+    old = _old(path)
+    if not out and old:  # a commit before the move: the old folder, under the folder's name now
+        out = {path + p[len(old):]: o for p, o in _ls(repo, commit, old).items()}
     return out
 
 
@@ -226,6 +251,8 @@ def main():
     args = [a for a in args if a != '--law']
     if not args:
         sys.exit(__doc__)
+    if len(args) > 1:  # a moved act by its old name
+        args[1] = NOW.get(args[1].rstrip('/'), args[1])
     day = args[0]
     try:
         dt.date.fromisoformat(day)
@@ -247,6 +274,7 @@ def main():
     if not hit:
         sys.exit(f'{act} is not in the record on {day}: it took effect later, or the name is wrong (see `python tools/on.py {day}`).')
     commit = hit[0]
+    act = act if _ls(None, commit, act) else (_old(act) or act)  # the act's folder in that commit
     if len(args) > 2:
         path = resolve(commit, act, args[2])
         if not path:

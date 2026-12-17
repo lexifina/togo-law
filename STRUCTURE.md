@@ -10,7 +10,7 @@
 | `ordonnances/<année>/...` | Une ordonnance |
 | `decrets/<année>/...` | Un décret |
 | `arretes/<année>/...` | Un arrêté (ministériel, interministériel ...) |
-| `decisions/<année>/...` | Une décision publiée au Journal officiel |
+| `decisions/<année>/...` | Une décision publiée au Journal officiel (les décisions n° 527 de 1938, n° 567 de 1939 et n° 215 APA de 1944, qui constituent des comités, étaient à la racine sous `constitution-1938/`, `constitution-1939/` et `constitution-1944/` jusqu'au 17 décembre 2026 ; `tools/on.py` lit encore ces noms) |
 
 L'année est celle de la signature. Quand une année compte plus de 990 actes d'un même type, elle est divisée par mois
 (`decrets/<année>/<mois>/...`). Aucun dossier ne compte plus de 1 000 entrées.
