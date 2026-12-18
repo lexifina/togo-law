@@ -1,0 +1,20 @@
+{
+"layout": "<type>/<year>/<number>-<subject>/ (the three committee decisions: decisions/<year>/)",
+"since": "2026-12-17",
+"note": "Three folders were moved by the layout move of 2026-12-17: constitution-1938/, constitution-1939/ and constitution-1944/ were committee decisions and went to decisions/<year>/ under the names the other decisions have (tools/on.py reads either name). Every other folder is where the builder puts it. A new constitution-<year>/ folder is an earlier constitution and stays at the top, as STRUCTURE.md says.",
+"carry": [
+"tools/on.py",
+"tools/en_vigueur_au.py"
+],
+"place": [
+[
+"constitution-\\d{4}",
+"\\g<0>"
+]
+],
+"paths": {
+"constitution-1938": "decisions/1938/527-portant-constitution-au-territoire-du-togo-d-un-comite-d-etu",
+"constitution-1939": "decisions/1939/567-portant-constitution-dans-le-territoire-du-togo-d-un-comite",
+"constitution-1944": "decisions/1944/n-215-apa-du-25-05-1944-portant-constitution-d-un-comite-de-l-uvre-des-prisonniers-d"
+}
+}
