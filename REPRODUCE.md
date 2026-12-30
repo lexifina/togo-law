@@ -20,9 +20,8 @@ in October 2026; their history is kept, and the folders were moved by a pure-ren
 
 ## Build
 
-Each act into articles ("Article premier:", "Art. 2:"), with the title and visas in `preambule.md` and the closing
-formula and signatures in `signatures.md`. Running heads, page numbers and division headings between articles are
-dropped; nothing else is changed: the publisher's OCR errors stay.
+Running heads, page numbers and division headings between articles are dropped; nothing else is changed: the
+publisher's OCR errors stay.
 
 The code that builds this repository was written with AI tools. No model output is used as legal text.
 
